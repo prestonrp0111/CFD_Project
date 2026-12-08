@@ -1,0 +1,1116 @@
+
+ Fire Dynamics Simulator
+
+ Current Date     : December  8, 2026  01:52:52
+ Revision         : FDS-6.11.1-0-gff928db-release
+ Revision Date    : Thu Jul 9 17:24:07 2026 -0400
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
+ Compilation Date : Fri-07/10/2026-01:12-PM
+
+ Number of MPI Processes:  6
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : (Concatenated) Centre for Studies on Technological Risk diesel pool fire experiment
+ Job ID string    : CERTEC_01_D3_cat
+
+
+ Miscellaneous Parameters
+
+   Total Number of Grid Cells     2396000
+   Maximum Cell Aspect Ratio        1.000
+   Initial Time Step (s)            0.030
+   CFL Velocity Norm                    2
+   Simulation Start Time (s)          0.0
+   Simulation End Time (s)           60.0
+   Background Pressure (Pa)     101325.00
+   Ambient Temperature (C)          12.14
+
+   3D Cartesian
+   VLES Calculation
+   Eddy Viscosity Model:  Deardorff (C_DEARDORFF = 0.10)
+   Surface INERT Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Surface POOL Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Surface PAN Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Turbulent Prandtl Number:         0.50
+   Turbulent Schmidt Number:         0.50
+
+
+ Pressure solver information
+
+   Solver:                            FFT
+   Velocity tolerance (m/s):    5.000E-02
+   Press eqn res tol (1/s^2):   2.000E+03
+   Max pressure iterations:            10
+
+
+ Mass Fraction Transformation Matrix to Convert Species Mixtures (Columns) to Primitive Species (Rows)
+
+                         AIR       DIESEL    PRODUCTS
+   NITROGEN              0.762220  0.000000  0.713673
+   OXYGEN                0.230922  0.000000  0.000000
+   CARBON DIOXIDE        0.000591  0.000000  0.197955
+   WATER VAPOR           0.006268  0.000000  0.087671
+   CARBON MONOXIDE       0.000000  0.000000  0.000064
+   SOOT                  0.000000  0.000000  0.000637
+   HYDROGEN              0.000000  0.000000  0.000000
+   HYDROGEN CYANIDE      0.000000  0.000000  0.000000
+   DIESEL                0.000000  1.000000  0.000000
+
+
+ Primitive Species Information
+
+   NITROGEN
+   Gas Species
+   Molecular Weight (g/mol)                28.01340
+   Ambient Density (kg/m^3)                1.197
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   OXYGEN
+   Gas Species
+   Molecular Weight (g/mol)                31.99880
+   Ambient Density (kg/m^3)                1.367
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   CARBON DIOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                44.00950
+   Ambient Density (kg/m^3)                1.880
+           Enthalpy of Formation (J/kg) -8.941E+06
+
+   WATER VAPOR
+   Gas Species
+   Molecular Weight (g/mol)                18.01528
+   Ambient Density (kg/m^3)                0.770
+           Enthalpy of Formation (J/kg) -1.342E+07
+
+   CARBON MONOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                28.01010
+   Ambient Density (kg/m^3)                1.196
+           Enthalpy of Formation (J/kg) -3.946E+06
+
+   SOOT
+   Gas Species
+   Molecular Weight (g/mol)                12.01070
+   Ambient Density (kg/m^3)                0.513
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN
+   Gas Species
+   Molecular Weight (g/mol)                 2.01588
+   Ambient Density (kg/m^3)                0.086
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN CYANIDE
+   Gas Species
+   Molecular Weight (g/mol)                27.02534
+   Ambient Density (kg/m^3)                1.154
+           Enthalpy of Formation (J/kg)  4.924E+06
+
+   DIESEL
+   Gas Species
+   Molecular Weight (g/mol)                28.05316
+   Ambient Density (kg/m^3)                1.198
+   Assumed Enthalpy of Formation (J/kg) -4.864E+05
+
+
+ Tracked (Lumped) Species Information
+
+   AIR
+   Molecular Weight (g/mol)            28.74636
+   Ambient Density (kg/m^3)            1.228
+   Initial Mass Fraction               1.000
+   Enthalpy of Formation (J/kg)     -8.942E+04
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.622196E-01      7.821628E-01
+   OXYGEN                         2.309216E-01      2.074501E-01
+   CARBON DIOXIDE                 5.912708E-04      3.862094E-04
+   WATER VAPOR                    6.267516E-03      1.000086E-02
+ 
+     Viscosity (kg/m/s) Ambient,  285 K:  1.759E-05
+                                  500 K:  2.612E-05
+                                 1000 K:  4.125E-05
+                                 1500 K:  5.371E-05
+                                 2000 K:  6.476E-05
+   Therm. Cond. (W/m/K) Ambient,  285 K:  2.503E-02
+                                  500 K:  3.813E-02
+                                 1000 K:  6.686E-02
+                                 1500 K:  9.251E-02
+                                 2000 K:  1.153E-01
+        Enthalpy (J/kg) Ambient,  285 K: -1.025E+05
+                                  500 K:  1.178E+05
+                                 1000 K:  6.679E+05
+                                 1500 K:  1.266E+06
+                                 2000 K:  1.892E+06
+    Spec. Heat (J/kg/K) Ambient,  285 K:  1.016E+03
+                                  500 K:  1.042E+03
+                                 1000 K:  1.156E+03
+                                 1500 K:  1.229E+03
+                                 2000 K:  1.270E+03
+   Diff. Coeff. (m^2/s) Ambient,  285 K:  1.897E-05
+                                  500 K:  4.962E-05
+                                 1000 K:  1.580E-04
+                                 1500 K:  3.095E-04
+                                 2000 K:  4.985E-04
+     Gibbs Energy Amb. (kJ/mol),  285 K: -5.726E+01
+                                  500 K: -1.008E+02
+                                 1000 K: -2.117E+02
+                                 1500 K: -3.313E+02
+                                 2000 K: -4.569E+02
+
+   DIESEL
+   Molecular Weight (g/mol)            28.05316
+   Ambient Density (kg/m^3)            1.198
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -4.864E+05
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   DIESEL                         1.000000E+00      1.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  285 K:  1.707E-05
+                                  500 K:  2.513E-05
+                                 1000 K:  3.951E-05
+                                 1500 K:  5.140E-05
+                                 2000 K:  6.195E-05
+   Therm. Cond. (W/m/K) Ambient,  285 K:  2.493E-02
+                                  500 K:  3.672E-02
+                                 1000 K:  5.773E-02
+                                 1500 K:  7.510E-02
+                                 2000 K:  9.051E-02
+        Enthalpy (J/kg) Ambient,  285 K:  2.959E+05
+                                  500 K:  5.187E+05
+                                 1000 K:  1.037E+06
+                                 1500 K:  1.556E+06
+                                 2000 K:  2.075E+06
+    Spec. Heat (J/kg/K) Ambient,  285 K:  1.037E+03
+                                  500 K:  1.037E+03
+                                 1000 K:  1.037E+03
+                                 1500 K:  1.037E+03
+                                 2000 K:  1.037E+03
+   Diff. Coeff. (m^2/s) Ambient,  285 K:  1.893E-05
+                                  500 K:  4.933E-05
+                                 1000 K:  1.568E-04
+                                 1500 K:  3.069E-04
+                                 2000 K:  4.943E-04
+
+   PRODUCTS
+   Molecular Weight (g/mol)            28.65664
+   Ambient Density (kg/m^3)            1.224
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -2.947E+06
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.136731E-01      7.300604E-01
+   CARBON DIOXIDE                 1.979553E-01      1.288979E-01
+   WATER VAPOR                    8.767097E-02      1.394569E-01
+   CARBON MONOXIDE                6.369100E-05      6.516114E-05
+   SOOT                           6.369100E-04      1.519620E-03
+   HYDROGEN CYANIDE               0.000000E+00      0.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  285 K:  1.588E-05
+                                  500 K:  2.402E-05
+                                 1000 K:  3.901E-05
+                                 1500 K:  5.143E-05
+                                 2000 K:  6.238E-05
+   Therm. Cond. (W/m/K) Ambient,  285 K:  2.286E-02
+                                  500 K:  3.614E-02
+                                 1000 K:  6.675E-02
+                                 1500 K:  9.534E-02
+                                 2000 K:  1.209E-01
+        Enthalpy (J/kg) Ambient,  285 K: -2.961E+06
+                                  500 K: -2.725E+06
+                                 1000 K: -2.123E+06
+                                 1500 K: -1.455E+06
+                                 2000 K: -7.482E+05
+    Spec. Heat (J/kg/K) Ambient,  285 K:  1.070E+03
+                                  500 K:  1.127E+03
+                                 1000 K:  1.279E+03
+                                 1500 K:  1.382E+03
+                                 2000 K:  1.441E+03
+   Diff. Coeff. (m^2/s) Ambient,  285 K:  1.849E-05
+                                  500 K:  4.919E-05
+                                 1000 K:  1.586E-04
+                                 1500 K:  3.117E-04
+                                 2000 K:  5.026E-04
+     Gibbs Energy Amb. (kJ/mol),  285 K: -1.549E+02
+                                  500 K: -1.987E+02
+                                 1000 K: -3.115E+02
+                                 1500 K: -4.340E+02
+                                 2000 K: -5.633E+02
+
+
+ Gas Phase Reaction Information
+
+   Solver Details:  
+
+      ODE Solver:  EXPLICIT EULER
+
+      Fuel                                           Heat of Combustion (kJ/kg)
+      DIESEL                                                         44471.0015
+      EPUMO2:                                                        13100.0000
+
+      Primitive Species Stoich. Coeff.
+      Species ID                                                          Molar
+      OXYGEN                                                          -2.976142
+      CARBON DIOXIDE                                                   1.975642
+      WATER VAPOR                                                      2.000000
+      CARBON MONOXIDE                                                  0.001002
+      SOOT                                                             0.023357
+      DIESEL                                                          -1.000000
+
+      Tracked (Lumped) Species Stoich. Coeff.
+      Species ID                                             Molar         Mass
+      AIR                                               -14.346305   -14.700805
+      DIESEL                                             -1.000000    -1.000000
+      PRODUCTS                                           15.370162    15.700805
+
+      Reaction Kinetics
+
+      Fast chemistry
+
+      Extinction Model:  EXTINCTION 1
+      Auto-Ignition Temperature (C):            -273.1
+      Critical Flame Temperature (C):           1427.0
+
+      Prescribed Radiative Fraction:             0.197
+
+
+ Material Information
+
+
+ Surface Conditions
+
+   0 INERT (DEFAULT)
+
+   1 POOL
+     Wall or Vent Temperature (C)   100.0
+     DIESEL Mass Flux (kg/s/m2)   5.400E-02
+
+   2 PAN
+
+   3 OPEN
+     Passive Vent to Atmosphere
+
+   4 MIRROR
+     Symmetry Plane
+
+   5 INTERPOLATED
+
+   6 PERIODIC
+
+   7 HVAC
+
+   8 MASSLESS TRACER
+
+   9 DROPLET
+
+  10 MASSLESS TARGET
+
+  11 PERIODIC FLOW ONLY
+
+
+ Lagrangian Particle Classes
+
+   1 RESERVED TARGET PARTICLE
+     SURFace ID: MASSLESS TARGET
+     # Reals: 695
+     # Integers: 23
+     # Logicals: 6
+
+
+ PROPerty Information
+
+   1 TC
+     Smokeview ID                sensor
+
+
+ Cut-off Density and Temperature
+
+    Minimum Temperature:  -259.1 C
+    Maximum Temperature:  2726.8 C
+    Minimum Density:  1.000E-02 kg/m3
+    Maximum Density:  1.000E+02 kg/m3
+
+
+ Device Information
+
+   1 ID: TC
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    1.000000E-02    1.000000E-02    2.840000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   2 ID: TC
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    1.000000E-02    1.000000E-02    3.960000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   3 ID: TC
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    1.000000E-02    1.000000E-02    5.530000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   4 ID: TC
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    1.000000E-02    1.000000E-02    6.960000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   5 ID: TC
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    1.000000E-02    1.000000E-02    1.101000E+01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   6 ID: HF_wide
+     QUANTITY: RADIATIVE HEAT FLUX
+     Coordinates (X,Y,Z):    8.770000E+00    2.000000E+00    1.000000E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+   7 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.000000E-02
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+   8 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+   9 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  10 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  11 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  12 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  13 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  14 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  15 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  16 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.500000E-01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  17 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  18 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  19 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  20 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  21 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  22 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  23 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  24 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  25 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  26 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  27 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  28 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  29 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  30 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  31 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  32 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  33 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  34 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  35 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  36 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    2.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  37 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  38 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  39 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  40 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  41 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  42 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  43 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  44 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  45 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  46 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    3.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  47 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  48 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  49 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  50 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  51 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  52 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  53 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  54 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  55 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  56 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  57 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  58 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  59 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  60 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  61 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  62 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  63 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  64 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  65 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  66 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    5.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  67 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  68 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  69 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  70 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  71 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  72 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  73 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  74 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  75 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  76 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    6.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  77 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  78 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  79 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  80 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  81 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  82 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  83 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  84 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  85 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  86 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    7.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  87 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  88 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  89 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  90 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  91 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  92 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  93 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  94 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  95 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  96 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    8.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  97 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.050000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  98 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.150000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  99 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.250000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 100 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.350000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 101 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.450000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 102 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.550000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 103 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.650000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 104 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.750000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 105 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.850000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 106 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    9.950000E+00
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 107 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.005000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 108 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.015000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 109 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.025000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 110 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.035000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 111 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.045000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 112 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.055000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 113 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.065000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 114 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.075000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 115 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.085000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 116 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.095000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 117 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.105000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 118 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.115000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 119 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.125000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 120 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.135000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 121 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.145000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 122 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.155000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 123 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.165000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 124 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.175000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 125 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.185000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 126 ID: HRRPUL
+     QUANTITY: HRRPUV
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.195000E+01
+     SPATIAL STATISTIC: VOLUME INTEGRAL
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 127 ID: x_max
+     QUANTITY: TEMPERATURE
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.950000E+00
+     SPATIAL STATISTIC: MAXLOC X
+     TEMPORAL STATISTIC: TIME AVERAGE
+ 128 ID: y_max
+     QUANTITY: TEMPERATURE
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    4.950000E+00
+     SPATIAL STATISTIC: MAXLOC Y
+     TEMPORAL STATISTIC: TIME AVERAGE
+ 129 ID: L_F
+     QUANTITY: CONTROL VALUE
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.000000E-03
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 130 ID: tilt
+     QUANTITY: CONTROL VALUE
+     Coordinates (X,Y,Z):   -1.000000E-03   -1.000000E-03    1.000000E-03
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+
+
+ Slice File Information, Mesh     1
+
+   1 Nodes:   0  40   0  40   2   2, Quantity: INTEGRATED INTENSITY
+   2 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+   3 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+   4 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+   5 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+   6 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+   7 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+   8 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+   9 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Slice File Information, Mesh     2
+
+   1 Nodes:   0  40   1   1   0  40, Quantity: VELOCITY
+   2 Nodes:   0  40   1   1   0  40, Quantity: U-VELOCITY
+   3 Nodes:   0  40   1   1   0  40, Quantity: V-VELOCITY
+   4 Nodes:   0  40   1   1   0  40, Quantity: W-VELOCITY
+   5 Nodes:   0  40   2   2   0  40, Quantity: TEMPERATURE
+   6 Nodes:   0  40   2   2   0  40, Quantity: HRRPUV
+   7 Nodes:   0  40   2   2   0  40, Quantity: INTEGRATED INTENSITY
+   8 Nodes:   0  40   0  40   2   2, Quantity: INTEGRATED INTENSITY
+   9 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+  10 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+  11 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+  12 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+  13 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+  14 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+  15 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+  16 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Slice File Information, Mesh     3
+
+   1 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+   2 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+   3 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+   4 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+   5 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+   6 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+   7 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+   8 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Slice File Information, Mesh     4
+
+   1 Nodes:   0  40   1   1   0  40, Quantity: VELOCITY
+   2 Nodes:   0  40   1   1   0  40, Quantity: U-VELOCITY
+   3 Nodes:   0  40   1   1   0  40, Quantity: V-VELOCITY
+   4 Nodes:   0  40   1   1   0  40, Quantity: W-VELOCITY
+   5 Nodes:   0  40   2   2   0  40, Quantity: TEMPERATURE
+   6 Nodes:   0  40   2   2   0  40, Quantity: HRRPUV
+   7 Nodes:   0  40   2   2   0  40, Quantity: INTEGRATED INTENSITY
+   8 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+   9 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+  10 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+  11 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+  12 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+  13 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+  14 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+  15 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Slice File Information, Mesh     5
+
+   1 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+   2 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+   3 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+   4 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+   5 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+   6 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+   7 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+   8 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Slice File Information, Mesh     6
+
+   1 Nodes:   0  40   1   1   0  40, Quantity: VELOCITY
+   2 Nodes:   0  40   1   1   0  40, Quantity: U-VELOCITY
+   3 Nodes:   0  40   1   1   0  40, Quantity: V-VELOCITY
+   4 Nodes:   0  40   1   1   0  40, Quantity: W-VELOCITY
+   5 Nodes:   0  40   2   2   0  40, Quantity: TEMPERATURE
+   6 Nodes:   0  40   2   2   0  40, Quantity: HRRPUV
+   7 Nodes:   0  40   2   2   0  40, Quantity: INTEGRATED INTENSITY
+   8 Nodes:   0  40   0  40   0  40, Quantity: U-VELOCITY
+   9 Nodes:   0  40   0  40   0  40, Quantity: V-VELOCITY
+  10 Nodes:   0  40   0  40   0  40, Quantity: W-VELOCITY
+  11 Nodes:   0  40   0  40   0  40, Quantity: TEMPERATURE
+  12 Nodes:   0  40   0  40   0  40, Quantity: DENSITY
+  13 Nodes:   0  40   0  40   0  40, Quantity: PRESSURE
+  14 Nodes:   0  40   0  40   0  40, Quantity: HRRPUV
+  15 Nodes:   0  40   0  40   0  40, Quantity: VISCOSITY
+
+
+ Radiation Model Information
+
+   Number of control angles  616
+   Time step increment         3
+   Angle increment             5
+   Theta band N_phi   Solid angle
+     1:        4     0.019
+     2:       12     0.019
+     3:       20     0.019
+     4:       24     0.021
+     5:       32     0.020
+     6:       36     0.021
+     7:       40     0.021
+     8:       44     0.021
+     9:       48     0.020
+    10:       48     0.020
+    11:       48     0.020
+    12:       48     0.020
+    13:       44     0.021
+    14:       40     0.021
+    15:       36     0.021
+    16:       32     0.020
+    17:       24     0.021
+    18:       20     0.019
+    19:       12     0.019
+    20:        4     0.019
+   Using gray gas absorption.
+   Mean beam length  1.000E+01 m
+ 
+ 
