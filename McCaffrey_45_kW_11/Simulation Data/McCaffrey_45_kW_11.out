@@ -1,0 +1,2441 @@
+
+ Fire Dynamics Simulator
+
+ Current Date     : December  8, 2026  15:34:35
+ Revision         : FDS-6.11.1-0-gff928db-release
+ Revision Date    : Thu Jul 9 17:24:07 2026 -0400
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
+ Compilation Date : Fri-07/10/2026-01:12-PM
+
+ Number of MPI Processes:  6
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : McCaffrey, NBSIR 79-1910, 44.9 kW Natural Gas
+ Job ID string    : McCaffrey_45_kW_11
+
+
+ Grid Dimensions, Mesh     1
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     1
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Grid Dimensions, Mesh     2
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     2
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Grid Dimensions, Mesh     3
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     3
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Grid Dimensions, Mesh     4
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     4
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Grid Dimensions, Mesh     5
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     5
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Grid Dimensions, Mesh     6
+
+   Cells in the X Direction           111
+   Cells in the Y Direction           111
+   Cells in the Z Direction            20
+   Number of Grid Cells            246420
+
+
+ Physical Dimensions, Mesh     6
+
+   Length (m)                       3.000
+   Width  (m)                       3.000
+   Height (m)                       0.545
+
+ Miscellaneous Parameters
+
+   Total Number of Grid Cells     1478520
+   Maximum Cell Aspect Ratio        1.009
+   Initial Time Step (s)            0.024
+   CFL Velocity Norm                    2
+   Simulation Start Time (s)          0.0
+   Simulation End Time (s)           30.0
+   Background Pressure (Pa)     101325.00
+   Ambient Temperature (C)          20.00
+
+   3D Cartesian
+   VLES Calculation
+   Eddy Viscosity Model:  Deardorff (C_DEARDORFF = 0.10)
+   Surface INERT Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Surface burner Eddy Viscosity Model:  WALE (C_WALE = 0.60)
+   Turbulent Prandtl Number:         0.50
+   Turbulent Schmidt Number:         0.50
+
+
+ Pressure solver information
+
+   Solver:                            FFT
+   Velocity tolerance (m/s):    1.355E-02
+   Press eqn res tol (1/s^2):   2.722E+04
+   Max pressure iterations:            10
+
+
+ Background Stratification
+
+      Z (m)     P_0 (Pa)    TMP_0 (C)
+   ------------------------------------
+        0.23    101322.28     20.00
+        0.20    101322.59     20.00
+        0.18    101322.92     20.00
+        0.15    101323.23     20.00
+        0.12    101323.55     20.00
+        0.10    101323.87     20.00
+        0.07    101324.19     20.00
+        0.04    101324.51     20.00
+        0.01    101324.83     20.00
+       -0.01    101325.15     20.00
+       -0.04    101325.47     20.00
+       -0.07    101325.79     20.00
+       -0.10    101326.11     20.00
+       -0.12    101326.43     20.00
+       -0.15    101326.75     20.00
+       -0.18    101327.07     20.00
+       -0.20    101327.39     20.00
+       -0.23    101327.71     20.00
+       -0.26    101328.03     20.00
+       -0.29    101328.35     20.00
+
+
+ Mass Fraction Transformation Matrix to Convert Species Mixtures (Columns) to Primitive Species (Rows)
+
+                         AIR       PRODUCTS  LNG     
+   NITROGEN              0.762470  0.719831  0.000000
+   OXYGEN                0.230997  0.000000  0.000000
+   CARBON DIOXIDE        0.000591  0.157448  0.000000
+   WATER VAPOR           0.005941  0.122720  0.000000
+   CARBON MONOXIDE       0.000000  0.000000  0.000000
+   SOOT                  0.000000  0.000000  0.000000
+   HYDROGEN              0.000000  0.000000  0.000000
+   HYDROGEN CYANIDE      0.000000  0.000000  0.000000
+   LNG                   0.000000  0.000000  1.000000
+
+
+ Primitive Species Information
+
+   NITROGEN
+   Gas Species
+   Molecular Weight (g/mol)                28.01340
+   Ambient Density (kg/m^3)                1.165
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   OXYGEN
+   Gas Species
+   Molecular Weight (g/mol)                31.99880
+   Ambient Density (kg/m^3)                1.330
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   CARBON DIOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                44.00950
+   Ambient Density (kg/m^3)                1.830
+           Enthalpy of Formation (J/kg) -8.941E+06
+
+   WATER VAPOR
+   Gas Species
+   Molecular Weight (g/mol)                18.01528
+   Ambient Density (kg/m^3)                0.749
+           Enthalpy of Formation (J/kg) -1.342E+07
+
+   CARBON MONOXIDE
+   Gas Species
+   Molecular Weight (g/mol)                28.01010
+   Ambient Density (kg/m^3)                1.164
+           Enthalpy of Formation (J/kg) -3.946E+06
+
+   SOOT
+   Gas Species
+   Molecular Weight (g/mol)                12.01070
+   Ambient Density (kg/m^3)                0.499
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN
+   Gas Species
+   Molecular Weight (g/mol)                 2.01588
+   Ambient Density (kg/m^3)                0.084
+           Enthalpy of Formation (J/kg)  0.000E+00
+
+   HYDROGEN CYANIDE
+   Gas Species
+   Molecular Weight (g/mol)                27.02534
+   Ambient Density (kg/m^3)                1.123
+           Enthalpy of Formation (J/kg)  4.924E+06
+
+   LNG
+   Gas Species
+   Molecular Weight (g/mol)                19.04836
+   Ambient Density (kg/m^3)                0.792
+   Assumed Enthalpy of Formation (J/kg) -8.197E+06
+
+
+ Tracked (Lumped) Species Information
+
+   AIR
+   Molecular Weight (g/mol)            28.75198
+   Ambient Density (kg/m^3)            1.195
+   Initial Mass Fraction               1.000
+   Enthalpy of Formation (J/kg)     -8.504E+04
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.624699E-01      7.825727E-01
+   OXYGEN                         2.309974E-01      2.075588E-01
+   CARBON DIOXIDE                 5.914650E-04      3.864118E-04
+   WATER VAPOR                    5.941209E-03      9.482037E-03
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  1.796E-05
+                                  500 K:  2.612E-05
+                                 1000 K:  4.125E-05
+                                 1500 K:  5.371E-05
+                                 2000 K:  6.476E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  2.556E-02
+                                  500 K:  3.814E-02
+                                 1000 K:  6.686E-02
+                                 1500 K:  9.249E-02
+                                 2000 K:  1.153E-01
+        Enthalpy (J/kg) Ambient,  293 K: -9.012E+04
+                                  500 K:  1.222E+05
+                                 1000 K:  6.721E+05
+                                 1500 K:  1.270E+06
+                                 2000 K:  1.896E+06
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.016E+03
+                                  500 K:  1.042E+03
+                                 1000 K:  1.156E+03
+                                 1500 K:  1.229E+03
+                                 2000 K:  1.270E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  1.991E-05
+                                  500 K:  4.961E-05
+                                 1000 K:  1.580E-04
+                                 1500 K:  3.095E-04
+                                 2000 K:  4.984E-04
+     Gibbs Energy Amb. (kJ/mol),  293 K: -5.873E+01
+                                  500 K: -1.007E+02
+                                 1000 K: -2.117E+02
+                                 1500 K: -3.312E+02
+                                 2000 K: -4.568E+02
+
+   PRODUCTS
+   Molecular Weight (g/mol)            27.71190
+   Ambient Density (kg/m^3)            1.152
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -3.055E+06
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   NITROGEN                       7.198314E-01      7.120840E-01
+   CARBON DIOXIDE                 1.574481E-01      9.914193E-02
+   WATER VAPOR                    1.227205E-01      1.887741E-01
+   CARBON MONOXIDE                0.000000E+00      0.000000E+00
+   SOOT                           0.000000E+00      0.000000E+00
+   HYDROGEN CYANIDE               0.000000E+00      0.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  1.602E-05
+                                  500 K:  2.377E-05
+                                 1000 K:  3.888E-05
+                                 1500 K:  5.148E-05
+                                 2000 K:  6.257E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  2.346E-02
+                                  500 K:  3.623E-02
+                                 1000 K:  6.748E-02
+                                 1500 K:  9.726E-02
+                                 2000 K:  1.241E-01
+        Enthalpy (J/kg) Ambient,  293 K: -3.061E+06
+                                  500 K: -2.826E+06
+                                 1000 K: -2.207E+06
+                                 1500 K: -1.519E+06
+                                 2000 K: -7.880E+05
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.109E+03
+                                  500 K:  1.160E+03
+                                 1000 K:  1.316E+03
+                                 1500 K:  1.426E+03
+                                 2000 K:  1.493E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  1.960E-05
+                                  500 K:  4.989E-05
+                                 1000 K:  1.614E-04
+                                 1500 K:  3.176E-04
+                                 2000 K:  5.125E-04
+     Gibbs Energy Amb. (kJ/mol),  293 K: -1.487E+02
+                                  500 K: -1.908E+02
+                                 1000 K: -3.029E+02
+                                 1500 K: -4.247E+02
+                                 2000 K: -5.532E+02
+
+   LNG
+   Molecular Weight (g/mol)            19.04836
+   Ambient Density (kg/m^3)            0.792
+   Initial Mass Fraction               0.000
+   Enthalpy of Formation (J/kg)     -8.197E+06
+
+   Sub Species                    Mass Fraction     Mole Fraction
+   LNG                            1.000000E+00      1.000000E+00
+ 
+     Viscosity (kg/m/s) Ambient,  293 K:  1.435E-05
+                                  500 K:  2.071E-05
+                                 1000 K:  3.256E-05
+                                 1500 K:  4.236E-05
+                                 2000 K:  5.105E-05
+   Therm. Cond. (W/m/K) Ambient,  293 K:  3.087E-02
+                                  500 K:  4.457E-02
+                                 1000 K:  7.006E-02
+                                 1500 K:  9.114E-02
+                                 2000 K:  1.098E-01
+        Enthalpy (J/kg) Ambient,  293 K: -8.205E+06
+                                  500 K: -7.889E+06
+                                 1000 K: -7.125E+06
+                                 1500 K: -6.361E+06
+                                 2000 K: -5.597E+06
+    Spec. Heat (J/kg/K) Ambient,  293 K:  1.528E+03
+                                  500 K:  1.528E+03
+                                 1000 K:  1.528E+03
+                                 1500 K:  1.528E+03
+                                 2000 K:  1.528E+03
+   Diff. Coeff. (m^2/s) Ambient,  293 K:  2.207E-05
+                                  500 K:  5.484E-05
+                                 1000 K:  1.743E-04
+                                 1500 K:  3.413E-04
+                                 2000 K:  5.495E-04
+
+
+ Gas Phase Reaction Information
+
+   Solver Details:  
+
+      ODE Solver:  EXPLICIT EULER
+
+      Fuel                                           Heat of Combustion (kJ/kg)
+      LNG                                                            45000.0000
+      EPUMO2:                                                        11539.2342
+
+      Primitive Species Stoich. Coeff.
+      Species ID                                                          Molar
+      OXYGEN                                                          -2.321450
+      CARBON DIOXIDE                                                   1.214300
+      WATER VAPOR                                                      2.214300
+      LNG                                                             -1.000000
+
+      Tracked (Lumped) Species Stoich. Coeff.
+      Species ID                                             Molar         Mass
+      AIR                                               -11.184540   -16.882177
+      PRODUCTS                                           12.291690    17.882177
+      LNG                                                -1.000000    -1.000000
+
+      Reaction Kinetics
+
+      Fast chemistry
+
+      Extinction Model:  EXTINCTION 1
+      Auto-Ignition Temperature (C):            -273.1
+      Critical Flame Temperature (C):           1427.0
+
+      Prescribed Radiative Fraction:             0.270
+
+
+ Material Information
+
+
+ Surface Conditions
+
+   0 INERT (DEFAULT)
+
+   1 burner
+     Wall or Vent Temperature (C)   608.0
+     HRR Per Unit Area (kW/m2)        499.0
+     LNG Mass Flux (kg/s/m2)   1.109E-02
+
+   2 OPEN
+     Passive Vent to Atmosphere
+
+   3 MIRROR
+     Symmetry Plane
+
+   4 INTERPOLATED
+
+   5 PERIODIC
+
+   6 HVAC
+
+   7 MASSLESS TRACER
+
+   8 DROPLET
+
+   9 MASSLESS TARGET
+
+  10 PERIODIC FLOW ONLY
+
+
+ Lagrangian Particle Classes
+
+
+ PROPerty Information
+
+   1 TC
+     Smokeview ID                sensor
+
+   2 BP
+     Smokeview ID                sensor
+
+
+ Cut-off Density and Temperature
+
+    Minimum Temperature:  -259.1 C
+    Maximum Temperature:  2726.8 C
+    Minimum Density:  1.000E-02 kg/m3
+    Maximum Density:  1.000E+02 kg/m3
+
+
+ Device Information
+
+   1 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.389000E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   2 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.115982E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   3 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.842963E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   4 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.569945E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   5 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.229693E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   6 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.502391E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   7 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.775089E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   8 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.047787E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+   9 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.320485E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  10 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.593183E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  11 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.865882E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  12 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.138580E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  13 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.411278E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  14 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.683976E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  15 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.956674E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  16 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.229372E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  17 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.502071E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  18 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.774769E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  19 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.047467E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  20 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.320165E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  21 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.592863E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  22 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.865561E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  23 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.138260E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  24 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.410958E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  25 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.683656E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  26 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.956354E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  27 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.229052E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  28 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.501750E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  29 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.774449E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  30 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.047147E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  31 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.319845E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  32 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.592543E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  33 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.865241E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  34 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.137939E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  35 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.410638E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  36 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.683336E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  37 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.956034E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  38 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.022873E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  39 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.050143E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  40 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.077413E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  41 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.104683E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  42 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.131952E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  43 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.159222E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  44 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.186492E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  45 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.213762E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  46 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.241032E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  47 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.268302E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  48 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.295571E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  49 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.322841E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  50 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.350111E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  51 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.377381E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  52 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.404651E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  53 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.431920E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  54 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.459190E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  55 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.486460E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  56 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.513730E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  57 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.541000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  58 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.568270E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  59 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.595539E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  60 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.622809E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  61 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.650079E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  62 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.677349E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  63 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.704619E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  64 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.731888E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  65 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.759158E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  66 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.786428E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  67 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.813698E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  68 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.840968E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  69 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.868238E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  70 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.895507E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  71 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.922777E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  72 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.950047E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  73 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.977317E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  74 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.004587E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  75 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.031856E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  76 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.059126E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  77 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.086396E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  78 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.113666E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  79 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.140936E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  80 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.168206E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  81 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.195475E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  82 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.222745E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  83 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.250015E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  84 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.277285E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  85 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.304555E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  86 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.331824E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  87 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.359094E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  88 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.386364E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  89 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.413634E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  90 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.440904E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  91 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.468173E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  92 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.495443E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  93 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.522713E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  94 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.549983E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  95 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.577253E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  96 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.604523E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  97 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.631792E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  98 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.659062E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+  99 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.686332E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 100 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.713602E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 101 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.740872E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 102 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.768141E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 103 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.795411E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 104 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.822681E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 105 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.849951E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 106 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.877221E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 107 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.904491E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 108 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.931760E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 109 ID: tmp
+     QUANTITY: THERMOCOUPLE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.959030E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: TC
+ 110 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.389000E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 111 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.115982E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 112 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.842963E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 113 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.569945E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 114 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.229693E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 115 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.502391E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 116 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.775089E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 117 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.047787E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 118 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.320485E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 119 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.593183E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 120 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.865882E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 121 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.138580E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 122 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.411278E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 123 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.683976E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 124 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.956674E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 125 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.229372E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 126 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.502071E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 127 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.774769E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 128 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.047467E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 129 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.320165E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 130 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.592863E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 131 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.865561E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 132 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.138260E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 133 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.410958E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 134 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.683656E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 135 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.956354E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 136 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.229052E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 137 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.501750E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 138 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.774449E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 139 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.047147E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 140 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.319845E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 141 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.592543E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 142 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.865241E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 143 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.137939E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 144 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.410638E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 145 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.683336E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 146 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.956034E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 147 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.022873E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 148 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.050143E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 149 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.077413E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 150 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.104683E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 151 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.131952E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 152 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.159222E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 153 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.186492E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 154 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.213762E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 155 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.241032E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 156 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.268302E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 157 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.295571E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 158 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.322841E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 159 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.350111E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 160 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.377381E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 161 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.404651E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 162 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.431920E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 163 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.459190E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 164 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.486460E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 165 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.513730E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 166 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.541000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 167 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.568270E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 168 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.595539E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 169 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.622809E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 170 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.650079E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 171 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.677349E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 172 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.704619E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 173 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.731888E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 174 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.759158E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 175 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.786428E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 176 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.813698E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 177 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.840968E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 178 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.868238E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 179 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.895507E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 180 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.922777E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 181 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.950047E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 182 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.977317E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 183 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.004587E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 184 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.031856E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 185 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.059126E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 186 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.086396E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 187 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.113666E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 188 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.140936E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 189 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.168206E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 190 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.195475E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 191 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.222745E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 192 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.250015E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 193 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.277285E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 194 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.304555E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 195 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.331824E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 196 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.359094E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 197 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.386364E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 198 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.413634E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 199 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.440904E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 200 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.468173E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 201 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.495443E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 202 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.522713E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 203 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.549983E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 204 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.577253E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 205 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.604523E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 206 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.631792E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 207 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.659062E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 208 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.686332E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 209 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.713602E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 210 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.740872E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 211 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.768141E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 212 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.795411E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 213 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.822681E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 214 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.849951E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 215 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.877221E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 216 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.904491E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 217 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.931760E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 218 ID: bdp
+     QUANTITY: BI-DIRECTIONAL PROBE
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.959030E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+  Property ID: BP
+ 219 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.389000E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 220 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.115982E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 221 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.842963E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 222 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.569945E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 223 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.229693E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 224 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.502391E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 225 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.775089E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 226 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.047787E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 227 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.320485E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 228 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.593183E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 229 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.865882E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 230 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.138580E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 231 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.411278E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 232 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.683976E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 233 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.956674E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 234 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.229372E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 235 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.502071E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 236 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.774769E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 237 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.047467E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 238 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.320165E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 239 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.592863E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 240 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.865561E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 241 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.138260E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 242 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.410958E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 243 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.683656E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 244 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.956354E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 245 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.229052E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 246 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.501750E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 247 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.774449E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 248 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.047147E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 249 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.319845E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 250 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.592543E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 251 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.865241E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 252 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.137939E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 253 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.410638E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 254 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.683336E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 255 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.956034E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 256 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.022873E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 257 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.050143E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 258 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.077413E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 259 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.104683E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 260 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.131952E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 261 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.159222E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 262 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.186492E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 263 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.213762E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 264 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.241032E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 265 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.268302E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 266 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.295571E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 267 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.322841E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 268 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.350111E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 269 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.377381E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 270 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.404651E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 271 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.431920E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 272 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.459190E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 273 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.486460E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 274 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.513730E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 275 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.541000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 276 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.568270E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 277 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.595539E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 278 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.622809E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 279 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.650079E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 280 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.677349E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 281 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.704619E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 282 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.731888E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 283 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.759158E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 284 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.786428E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 285 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.813698E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 286 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.840968E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 287 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.868238E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 288 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.895507E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 289 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.922777E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 290 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.950047E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 291 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.977317E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 292 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.004587E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 293 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.031856E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 294 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.059126E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 295 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.086396E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 296 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.113666E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 297 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.140936E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 298 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.168206E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 299 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.195475E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 300 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.222745E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 301 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.250015E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 302 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.277285E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 303 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.304555E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 304 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.331824E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 305 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.359094E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 306 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.386364E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 307 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.413634E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 308 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.440904E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 309 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.468173E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 310 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.495443E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 311 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.522713E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 312 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.549983E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 313 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.577253E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 314 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.604523E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 315 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.631792E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 316 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.659062E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 317 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.686332E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 318 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.713602E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 319 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.740872E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 320 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.768141E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 321 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.795411E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 322 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.822681E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 323 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.849951E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 324 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.877221E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 325 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.904491E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 326 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.931760E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 327 ID: vel
+     QUANTITY: VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.959030E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 328 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.389000E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 329 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.115982E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 330 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.842963E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 331 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.569945E-02
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 332 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.229693E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 333 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.502391E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 334 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.775089E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 335 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.047787E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 336 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.320485E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 337 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.593183E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 338 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.865882E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 339 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.138580E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 340 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.411278E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 341 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.683976E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 342 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    3.956674E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 343 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.229372E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 344 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.502071E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 345 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    4.774769E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 346 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.047467E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 347 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.320165E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 348 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.592863E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 349 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    5.865561E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 350 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.138260E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 351 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.410958E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 352 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.683656E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 353 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    6.956354E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 354 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.229052E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 355 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.501750E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 356 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    7.774449E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 357 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.047147E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 358 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.319845E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 359 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.592543E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 360 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    8.865241E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 361 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.137939E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 362 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.410638E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 363 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.683336E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 364 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    9.956034E-01
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 365 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.022873E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 366 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.050143E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 367 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.077413E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 368 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.104683E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 369 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.131952E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 370 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.159222E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 371 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.186492E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 372 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.213762E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 373 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.241032E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 374 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.268302E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 375 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.295571E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 376 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.322841E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 377 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.350111E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 378 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.377381E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 379 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.404651E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 380 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.431920E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 381 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.459190E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 382 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.486460E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 383 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.513730E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 384 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.541000E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 385 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.568270E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 386 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.595539E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 387 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.622809E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 388 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.650079E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 389 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.677349E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 390 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.704619E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 391 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.731888E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 392 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.759158E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 393 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.786428E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 394 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.813698E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 395 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.840968E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 396 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.868238E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 397 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.895507E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 398 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.922777E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 399 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.950047E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 400 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    1.977317E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 401 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.004587E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 402 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.031856E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 403 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.059126E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 404 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.086396E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 405 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.113666E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 406 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.140936E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 407 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.168206E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 408 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.195475E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 409 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.222745E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 410 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.250015E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 411 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.277285E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 412 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.304555E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 413 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.331824E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 414 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.359094E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 415 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.386364E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 416 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.413634E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 417 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.440904E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 418 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.468173E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 419 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.495443E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 420 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.522713E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 421 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.549983E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 422 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.577253E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 423 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.604523E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 424 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.631792E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 425 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.659062E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 426 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.686332E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 427 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.713602E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 428 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.740872E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 429 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.768141E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 430 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.795411E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 431 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.822681E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 432 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.849951E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 433 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.877221E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 434 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.904491E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 435 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.931760E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+ 436 ID: w-vel
+     QUANTITY: W-VELOCITY
+     Coordinates (X,Y,Z):    0.000000E+00    0.000000E+00    2.959030E+00
+     TEMPORAL STATISTIC: RUNNING AVERAGE
+
+
+ Slice File Information, Mesh     1
+
+   1 Nodes:   0 111  56  56   0  20, Quantity: TEMPERATURE
+   2 Nodes:   0 111  56  56   0  20, Quantity: U-VELOCITY
+   3 Nodes:   0 111  56  56   0  20, Quantity: V-VELOCITY
+   4 Nodes:   0 111  56  56   0  20, Quantity: W-VELOCITY
+   5 Nodes:  18  93  18  93  11  20, Quantity: TEMPERATURE
+   6 Nodes:  18  93  18  93  11  20, Quantity: DENSITY
+   7 Nodes:  18  93  18  93  11  20, Quantity: U-VELOCITY
+   8 Nodes:  18  93  18  93  11  20, Quantity: V-VELOCITY
+   9 Nodes:  18  93  18  93  11  20, Quantity: W-VELOCITY
+  10 Nodes:  18  93  18  93  11  20, Quantity: HRRPUV
+
+
+ Radiation Model Information
+
+   Number of control angles  104
+   Time step increment         3
+   Angle increment             5
+   Theta band N_phi   Solid angle
+     1:        4     0.120
+     2:       12     0.114
+     3:       16     0.127
+     4:       20     0.120
+     5:       20     0.120
+     6:       16     0.127
+     7:       12     0.114
+     8:        4     0.120
+   Using gray gas absorption.
+   Mean beam length  1.000E-01 m
+ 
+ 
