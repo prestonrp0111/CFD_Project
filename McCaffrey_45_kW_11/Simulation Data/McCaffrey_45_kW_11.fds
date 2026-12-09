@@ -6,12 +6,11 @@ National Bureau of Standards, NBSIR 79-1910, 1979.
 [McCaffrey, 1981] B. J. McCaffrey. Some Measurements of the Radiative Power Output of Diffusion Flames.
 In Western-States Section of the Combustion Institute, Paper No. WSS/CT 81-15, 1981.
 
-6-mesh vertical split (exact same domain and cell size as the 27-mesh original)
-&MULT ID='m1', DZ=0.5454545454545454, K_LOWER=0, K_UPPER=5 /
-&MESH IJK=111, 111, 20, XB=-1.5, 1.5, -1.5, 1.5, -0.3, 0.2454545454545454, MULT_ID='m1' /
+&MULT ID='m1', DZ=0.4090909090909091, K_LOWER=0, K_UPPER=7 /
+&MESH IJK=111, 111, 15, XB=-1.5, 1.5, -1.5, 1.5, -0.3, 0.1090909090909091, MULT_ID='m1' /
 
 &TIME T_END=30. /
-&DUMP DT_SL3D=0.05 /
+&DUMP DT_SL3D=0.05, DT_RESTART=5.0 /
 
 &SURF ID='burner', HRRPUA=499., TMP_FRONT=608., COLOR='RED' /
 &OBST XB=-0.15,0.15,-.15,0.15,-.10,0.00,SURF_IDS='burner','INERT','INERT' /
