@@ -7568,3 +7568,23 @@
  Total Elapsed Wall Clock Time (s):    11024.860
 
 STOP: FDS stopped by user (CHID: McCaffrey_57_kW_11)
+
+ Fire Dynamics Simulator
+
+ Current Date     : December  9, 2026  17:34:19
+ Revision         : FDS-6.11.1-0-gff928db-release
+ Revision Date    : Thu Jul 9 17:24:07 2026 -0400
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
+ Compilation Date : Fri-07/10/2026-01:12-PM
+
+ Number of MPI Processes:  8
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : McCaffrey, NBSIR 79-1910, 57.5 kW Natural Gas
+ Job ID string    : McCaffrey_57_kW_11
+

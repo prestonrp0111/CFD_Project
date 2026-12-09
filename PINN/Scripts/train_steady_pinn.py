@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 # ---------------------------------------------------------------------------
 DATA_PATH = Path("/mnt/d/Program Files/CFD_Project_V2/CFD_Project/CERTEC_04_D3/steady_plume_3d.npz")
 
-SCENARIO = "noisy"  # options: "baseline", "noisy", "sparse_2alt"
+SCENARIO = "single_sweep"  # options: "baseline", "noisy", "sparse_2alt", single_sweep"
 
 SCENARIOS = {
     "baseline": {
@@ -54,6 +54,15 @@ SCENARIOS = {
         "w_data": 8.0,
         "steps": 8000,
     },
+    "single_sweep": {
+    "z_levels": [10.0],
+    "pts_per_loop": 92,
+    "pts_climb": 0,
+    "noise_u": 0.0,
+    "noise_T": 0.0,
+    "w_data": 10.0,
+    "steps": 8000,
+},
 }
 
 CFG = SCENARIOS[SCENARIO]
