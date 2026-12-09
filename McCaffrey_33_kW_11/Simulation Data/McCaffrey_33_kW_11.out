@@ -7337,3 +7337,23 @@
        Min divergence: -0.77E+00 at (58,64,2)
        Max VN number :  0.11E+00 at (57,56,1)
  
+
+ Fire Dynamics Simulator
+
+ Current Date     : December  9, 2026  16:16:37
+ Revision         : FDS-6.11.1-0-gff928db-release
+ Revision Date    : Thu Jul 9 17:24:07 2026 -0400
+ Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
+ Compilation Date : Fri-07/10/2026-01:12-PM
+
+ Number of MPI Processes:  8
+
+ MPI version: 4.1
+ MPI library version: Intel(R) MPI Library 2021.16 for Windows* OS
+
+ Hypre library version: v3.0.0
+ Sundials library version: v7.5.0
+
+ Job TITLE        : McCaffrey, NBSIR 79-1910, 33.0 kW Natural Gas
+ Job ID string    : McCaffrey_33_kW_11
+

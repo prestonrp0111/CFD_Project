@@ -10,6 +10,7 @@ In Western-States Section of the Combustion Institute, Paper No. WSS/CT 81-15, 1
 &MESH IJK=111, 111, 15, XB=-1.5, 1.5, -1.5, 1.5, -0.3, 0.1090909090909091, MULT_ID='m1' /
 
 &TIME T_END=30. /
+&MISC RESTART=.TRUE. /
 &DUMP DT_SL3D=0.05, DT_RESTART=5.0 /
 
 &SURF ID='burner', HRRPUA=639., TMP_FRONT=534., COLOR='RED' /
