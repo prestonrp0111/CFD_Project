@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 import time
 
@@ -24,7 +25,7 @@ import matplotlib.pyplot as plt
 # ---------------------------------------------------------------------------
 DATA_PATH = Path("/mnt/d/Program Files/CFD_Project_V2/CFD_Project/CERTEC_04_D3/steady_plume_3d.npz")
 
-SCENARIO = "single_sweep"  # options: baseline, noisy, sparse_2alt, single_sweep, single_sweep_noisy
+SCENARIO = "single_sweep_symmetry"  # choose any key in SCENARIOS
 
 SCENARIOS = {
     "baseline": {
@@ -72,12 +73,28 @@ SCENARIOS = {
         "w_data": 10.0,
         "steps": 8000,
     },
+    "single_sweep_symmetry": {
+        "z_levels": [10.0],
+         "pts_per_loop": 92,
+        "pts_climb": 0,
+        "noise_u": 0.20,
+        "noise_T": 3.0,
+        "w_data": 10.0,
+        "steps": 8000,
+},
 }
 
 CFG = SCENARIOS[SCENARIO]
 
-OUT_PLOT_WIN = DATA_PATH.parent / f"pinn_vs_fds_certec04_{SCENARIO}.png"
-OUT_PLOT_LOCAL = Path.home() / "pinn_plume" / f"pinn_vs_fds_certec04_{SCENARIO}.png"
+RUN_SEED = int(os.environ.get("PINN_SEED", "42"))
+
+OUT_PLOT_WIN = DATA_PATH.parent / (
+    f"pinn_vs_fds_certec04_{SCENARIO}_sim_seed{RUN_SEED}.png"
+)
+
+OUT_PLOT_LOCAL = Path.home() / "pinn_plume" / (
+    f"pinn_vs_fds_certec04_{SCENARIO}_sim_seed{RUN_SEED}.png"
+)
 
 X_BOUNDS = (-4.0, 5.2)
 Y_BOUNDS = (-4.0, 4.0)
@@ -99,7 +116,7 @@ P0 = 20.0    # Pa
 MU0 = 0.5    # kg/(m*s)
 
 # Network & optimizer settings
-SEED = 42
+SEED = int(os.environ.get("PINN_SEED", "42"))
 NUM_FREQS = 32
 FOURIER_SIGMA = 1.5
 HIDDEN_WIDTH = 128
@@ -118,9 +135,14 @@ W_MASS = 0.2
 W_MOM = 1.0
 W_ENG = 1.0
 W_BC = 2.0
-W_QC = 0.5
-W_MU_REG = 1e-3
+W_QC = 0.0
+W_MU_REG = 0.0
+W_SYM = 1.0
+W_SIM = 1.0
+W_RADIAL = 0.0
 
+ALL_LATERAL_BC = True
+Z_VIRTUAL = 0.0
 
 # ---------------------------------------------------------------------------
 # 2. Load Cropped FDS Volume & Generate Synthetic Drone Trajectory
@@ -159,7 +181,7 @@ def sample_drone_trajectory(x, y, z, fields, seed=SEED):
     x_lo, x_hi = float(x[0]) + 0.05, float(x[-1]) - 0.05
     y_lo, y_hi = float(y[0]) + 0.05, float(y[-1]) - 0.05
 
-    if SCENARIO in ("single_sweep", "single_sweep_noisy"):
+    if SCENARIO in ("single_sweep", "single_sweep_noisy", "single_sweep_symmetry"):
         # One straight horizontal sampling line through the CFD volume.
         xs = np.linspace(x_lo, x_hi, CFG["pts_per_loop"])
         ys = np.zeros_like(xs)
@@ -339,6 +361,62 @@ def main():
     pts_obs = jnp.asarray(pts_obs_np)
     val_obs = jnp.asarray(val_obs_np)
 
+    XC, YC = 0.0, 0.0
+    if W_SYM > 0.0 or W_SIM > 0.0 or W_RADIAL > 0.0:
+        # Estimate x center from observations; assume the sweep crosses the axis.
+        temp_excess = np.maximum(val_obs_np[:, 3] - T_inf, 0.0)
+        center_weights = temp_excess**2
+        if float(np.sum(center_weights)) <= 1e-8:
+            raise ValueError("Cannot estimate plume center: no positive temperature excess.")
+        XC = float(np.sum(pts_obs_np[:, 0] * center_weights) / np.sum(center_weights))
+        YC = float(pts_obs_np[0, 1])
+        print(f"Estimated plume center: x={XC:.3f}, y={YC:.3f} m")
+    print(f"Symmetry loss weight: {W_SYM}")
+    print(f"Similarity loss weight: {W_SIM}")
+    print(f"All lateral boundaries: {ALL_LATERAL_BC}")
+    print(f"Flux loss weight: {W_QC}; viscosity regularization: {W_MU_REG}")
+
+    # Centerline similarity points: coordinates only, no FDS field targets.
+    if W_SIM > 0.0:
+        z_drone = float(CFG["z_levels"][0])
+        if not Z_VIRTUAL < float(z[0]) or not float(z[0]) <= z_drone <= float(z[-1]):
+            raise ValueError("Similarity requires a virtual origin below the domain and a reference altitude inside it.")
+        z_sim = jnp.linspace(float(z[0]), float(z[-1]), 32)
+        pts_sim = jnp.stack([
+            jnp.full_like(z_sim, XC),
+            jnp.full_like(z_sim, YC),
+            z_sim
+        ], axis=-1)
+        pt_ref = jnp.array([XC, YC, z_drone], dtype=jnp.float32)
+        ratio_sim = (z_sim - Z_VIRTUAL) / (z_drone - Z_VIRTUAL)
+        scale_T_sim = ratio_sim ** (-5.0 / 3.0)
+        scale_w_sim = ratio_sim ** (-1.0 / 3.0)
+        print(f"Similarity reference: z={z_drone:.2f} m; virtual origin={Z_VIRTUAL:.2f} m")
+
+    # Fixed, area-weighted radial pairs within the validated common radius.
+    print(f"Radial similarity loss weight: {W_RADIAL}")
+    if W_RADIAL > 0.0:
+        z_drone_rad = float(CFG["z_levels"][0])
+        if not Z_VIRTUAL < float(z[0]) or not float(z[0]) <= z_drone_rad <= float(z[-1]):
+            raise ValueError("Invalid radial similarity heights.")
+        edge = min(XC-x[0], x[-1]-XC, YC-y[0], y[-1]-YC)
+        if edge <= 0:
+            raise ValueError("Plume center must be inside the domain.")
+        eta_max = 0.98 * edge / (float(z[-1]) - Z_VIRTUAL)
+        # Midpoints uniformly spaced in eta^2 give equal-area annuli.
+        eta = eta_max * np.sqrt((np.arange(16) + 0.5) / 16)
+        angles = np.linspace(0, 2*np.pi, 16, endpoint=False)
+        heights = np.linspace(float(z[0]), float(z[-1]), 9)
+        E, A, H = np.meshgrid(eta, angles, heights, indexing="ij")
+        R = E * (H - Z_VIRTUAL)
+        Rref = E * (z_drone_rad - Z_VIRTUAL)
+        pts_rad = jnp.asarray(np.stack([XC+R*np.cos(A), YC+R*np.sin(A), H], axis=-1).reshape(-1,3), dtype=jnp.float32)
+        pts_rad_ref = jnp.asarray(np.stack([XC+Rref*np.cos(A), YC+Rref*np.sin(A), np.full_like(H,z_drone_rad)], axis=-1).reshape(-1,3), dtype=jnp.float32)
+        ratio_rad = jnp.asarray(((H-Z_VIRTUAL)/(z_drone_rad-Z_VIRTUAL)).ravel(), dtype=jnp.float32)
+        scale_T_rad = ratio_rad**(-5.0/3.0)
+        scale_w_rad = ratio_rad**(-1.0/3.0)
+        print(f"Radial similarity: {len(pts_rad)} pairs; eta_max={eta_max:.3f}")
+
     nq = 20
     xq = np.linspace(x[0], x[-1], nq)
     yq = np.linspace(y[0], y[-1], nq)
@@ -376,6 +454,51 @@ def main():
         l_eng = jnp.mean(rE**2)
         l_mu = jnp.mean(mu_c**2)
 
+        # Soft 90-degree rotational symmetry for T and w only.
+        if W_SYM > 0.0:
+            xr = col_pts[:, 0] - XC
+            yr = col_pts[:, 1] - YC
+            rotated_pts = jnp.stack([XC - yr, YC + xr, col_pts[:, 2]], axis=-1)
+            valid = jnp.all(
+                (rotated_pts >= xyz_min_j) & (rotated_pts <= xyz_max_j), axis=-1
+            )
+            rotated_pts = jnp.clip(rotated_pts, xyz_min_j, xyz_max_j)
+            pred_original = jax.vmap(lambda pt: model(pt, B))(col_pts)
+            pred_rotated = jax.vmap(lambda pt: model(pt, B))(rotated_pts)
+            dw_sym = (pred_original[:, 2] - pred_rotated[:, 2]) / U0
+            dT_sym = (pred_original[:, 3] - pred_rotated[:, 3]) / DT0
+            sym_error = dw_sym**2 + dT_sym**2
+            l_sym = jnp.sum(jnp.where(valid, sym_error, 0.0)) / jnp.maximum(jnp.sum(valid), 1)
+        else:
+            l_sym = jnp.array(0.0)
+
+        # Soft pure-plume similarity: use the model's own prediction at
+        # the measurement altitude as the reference, not the full FDS field.
+        if W_SIM > 0.0:
+            ref = model(pt_ref, B)
+            pred_sim = jax.vmap(lambda pt: model(pt, B))(pts_sim)
+            T_target = T_inf + (ref[3] - T_inf) * scale_T_sim
+            w_target = ref[2] * scale_w_sim
+            l_sim = jnp.mean(
+                ((pred_sim[:, 3] - T_target) / DT0)**2
+                + ((pred_sim[:, 2] - w_target) / U0)**2
+            )
+        else:
+            l_sim = jnp.array(0.0)
+
+        # Compare angular-mean profiles, matching the diagnostic's scaling test.
+        # No additional FDS values enter this loss.
+        if W_RADIAL > 0.0:
+            rad = jax.vmap(lambda pt: model(pt, B))(pts_rad)
+            rad_ref = jax.vmap(lambda pt: model(pt, B))(pts_rad_ref)
+            err_T = ((rad[:, 3] - T_inf) - (rad_ref[:, 3] - T_inf)*scale_T_rad) / DT0
+            err_w = (rad[:, 2] - rad_ref[:, 2]*scale_w_rad) / U0
+            # Average over angles before squaring; symmetry is handled separately.
+            l_radial = jnp.mean(jnp.mean(err_T.reshape(16,16,9), axis=1)**2
+                                + jnp.mean(err_w.reshape(16,16,9), axis=1)**2)
+        else:
+            l_radial = jnp.array(0.0)
+
         pred_bc = jax.vmap(lambda pt: model(pt, B))(bc_pts)
         l_bc = jnp.mean((pred_bc[:, 4] / P0) ** 2 + ((pred_bc[:, 3] - T_inf) / DT0) ** 2)
 
@@ -394,22 +517,105 @@ def main():
             + W_BC * l_bc
             + W_QC * l_qc
             + W_MU_REG * l_mu
+            + W_SYM * l_sym
+            + W_SIM * l_sim
+            + W_RADIAL * l_radial
         )
-        aux = (l_data, l_mass, l_mom, l_eng, l_bc, l_qc, jnp.mean(qc_planes), jnp.median(mu_c))
+        aux = (l_data, l_mass, l_mom, l_eng, l_bc, l_qc, jnp.mean(qc_planes), jnp.median(mu_c), l_sym, l_sim, l_radial)
         return total, aux
 
+    
     @eqx.filter_jit
     def train_step(model, opt_state, step_key):
         k1, k2 = jax.random.split(step_key)
-        col_pts = jax.random.uniform(k1, (N_COL, 3), minval=xyz_min_j, maxval=xyz_max_j)
-        bc_yz = jax.random.uniform(k2, (N_BC, 2), minval=xyz_min_j[1:], maxval=xyz_max_j[1:])
-        bc_x = jnp.full((N_BC, 1), xyz_max_j[0], dtype=jnp.float32)
-        bc_pts = jnp.concatenate([bc_x, bc_yz], axis=-1)
 
-        (loss, aux), grads = eqx.filter_value_and_grad(loss_fn, has_aux=True)(model, col_pts, bc_pts)
-        updates, opt_state = optimizer.update(grads, opt_state, eqx.filter(model, eqx.is_inexact_array))
+        # Interior collocation points
+        col_pts = jax.random.uniform(
+            k1, (N_COL, 3),
+            minval=xyz_min_j,
+            maxval=xyz_max_j
+        )
+
+        if ALL_LATERAL_BC:
+
+            n_face = N_BC // 4
+            keys_bc = jax.random.split(k2, 4)
+
+            # Negative X boundary
+            bc_xmin = jax.random.uniform(
+                keys_bc[0], (n_face, 3),
+                minval=xyz_min_j,
+                maxval=xyz_max_j
+            )
+            bc_xmin = bc_xmin.at[:, 0].set(xyz_min_j[0])
+
+            # Positive X boundary
+            bc_xmax = jax.random.uniform(
+                keys_bc[1], (n_face, 3),
+                minval=xyz_min_j,
+                maxval=xyz_max_j
+            )
+            bc_xmax = bc_xmax.at[:, 0].set(xyz_max_j[0])
+
+            # Negative Y boundary
+            bc_ymin = jax.random.uniform(
+                keys_bc[2], (n_face, 3),
+                minval=xyz_min_j,
+                maxval=xyz_max_j
+            )
+            bc_ymin = bc_ymin.at[:, 1].set(xyz_min_j[1])
+
+            # Positive Y boundary
+            bc_ymax = jax.random.uniform(
+                keys_bc[3], (n_face, 3),
+                minval=xyz_min_j,
+                maxval=xyz_max_j
+            )
+            bc_ymax = bc_ymax.at[:, 1].set(xyz_max_j[1])
+
+            # Combine all four lateral boundaries
+            bc_pts = jnp.concatenate([
+                bc_xmin,
+                bc_xmax,
+                bc_ymin,
+                bc_ymax
+            ], axis=0)
+
+        else:
+
+            # Original single-boundary configuration
+            bc_yz = jax.random.uniform(
+                k2, (N_BC, 2),
+                minval=xyz_min_j[1:],
+                maxval=xyz_max_j[1:]
+            )
+
+            bc_x = jnp.full(
+                (N_BC, 1),
+                xyz_max_j[0],
+                dtype=jnp.float32
+            )
+
+            bc_pts = jnp.concatenate(
+                [bc_x, bc_yz], axis=-1
+            )
+
+        # Calculate loss and gradients
+        (loss, aux), grads = eqx.filter_value_and_grad(
+            loss_fn, has_aux=True
+        )(model, col_pts, bc_pts)
+
+        # Update neural network parameters
+        updates, opt_state = optimizer.update(
+            grads,
+            opt_state,
+            eqx.filter(model, eqx.is_inexact_array)
+        )
+
         model = eqx.apply_updates(model, updates)
+
         return model, opt_state, loss, aux
+
 
     print("\nCompiling/loading JIT training step...")
     t0 = time.perf_counter()
@@ -421,13 +627,20 @@ def main():
             print(f"Step 1 ready in {time.perf_counter() - t0:.1f}s. Starting training loop...")
             t_train = time.perf_counter()
         if step == 1 or step % 1000 == 0 or step == STEPS:
-            l_data, l_mass, l_mom, l_eng, l_bc, l_qc, qc_mean, mu_med = [float(a) for a in aux]
+            l_data, l_mass, l_mom, l_eng, l_bc, l_qc, qc_mean, mu_med, l_sym, l_sim, l_radial = [float(a) for a in aux]
             print(
                 f"Step {step:5d}/{STEPS} | tot={float(loss):.4e} | data={l_data:.4e} | "
-                f"mom={l_mom:.3e} eng={l_eng:.3e} | Q_c={qc_mean:7.1f} kW | mu_med={mu_med:.3f}"
+                f"mom={l_mom:.3e} eng={l_eng:.3e} sym={l_sym:.3e} sim={l_sim:.3e} rad={l_radial:.3e} | Q_c={qc_mean:7.1f} kW | mu_med={mu_med:.3f}"
             )
 
     print(f"Training completed in {time.perf_counter() - t_train:.1f}s.")
+
+    if W_SIM > 0.0:
+        print("\n=== PINN centerline development ===")
+        for height in (float(z[0]), z_drone, float(z[-1])):
+            point = jnp.array([XC, YC, height], dtype=jnp.float32)
+            values = np.asarray(model(point, B))
+            print(f"  z={height:.2f} m | T={values[3]:.2f} K | w={values[2]:.3f} m/s")
 
     # Full unseen 3D volume evaluation
     X, Y, Z = np.meshgrid(x, y, z, indexing="ij")

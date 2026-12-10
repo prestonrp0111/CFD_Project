@@ -1,0 +1,48 @@
+Scenario: 'single_sweep_symmetry' | noise_u=0.2 m/s, noise_T=3.0 K, z_levels=[10.0]
+W20261209 20:37:23.571075 129062878441792 agent.cpp:608] sysfs nodes path '/sys/class/kfd/kfd/topology/nodes' does not exist
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to gpu.
+JAX devices: [RocmDevice(id=0)]
+Synthetic drone samples: 92 points (0.03% of 294,400 voxels)
+Estimated plume center: x=0.067, y=0.000 m
+Symmetry loss weight: 1.0
+Similarity loss weight: 1.0
+All lateral boundaries: True
+Flux loss weight: 0.0; viscosity regularization: 0.0
+Similarity reference: z=10.00 m; virtual origin=0.00 m
+Radial similarity loss weight: 0.0
+
+Compiling/loading JIT training step...
+W1209 20:37:29.980894   14845 pjrt_executable.cc:642] Assume version compatibility. PjRt-IFRT does not track XLA executable versions.
+Step 1 ready in 3.6s. Starting training loop...
+Step     1/8000 | tot=6.0743e+00 | data=6.0592e-01 | mom=2.078e-04 eng=9.463e-07 sym=2.692e-05 sim=1.529e-04 rad=0.000e+00 | Q_c=-1286.3 kW | mu_med=0.344
+Step  1000/8000 | tot=1.5114e-02 | data=1.4578e-03 | mom=8.549e-05 eng=9.016e-05 sym=1.573e-04 sim=2.427e-06 rad=0.000e+00 | Q_c=12187.4 kW | mu_med=0.445
+Step  2000/8000 | tot=1.3605e-02 | data=1.3231e-03 | mom=6.315e-05 eng=5.926e-05 sym=1.301e-04 sim=4.522e-06 rad=0.000e+00 | Q_c=12286.8 kW | mu_med=0.343
+Step  3000/8000 | tot=1.1717e-02 | data=1.1342e-03 | mom=1.051e-04 eng=3.810e-05 sym=1.150e-04 sim=1.679e-06 rad=0.000e+00 | Q_c=12119.0 kW | mu_med=0.259
+Step  4000/8000 | tot=1.1088e-02 | data=1.0695e-03 | mom=1.573e-04 eng=3.888e-05 sym=1.046e-04 sim=4.343e-06 rad=0.000e+00 | Q_c=12098.6 kW | mu_med=0.214
+Step  5000/8000 | tot=1.0466e-02 | data=1.0123e-03 | mom=1.161e-04 eng=4.203e-05 sym=8.346e-05 sim=6.661e-06 rad=0.000e+00 | Q_c=12029.8 kW | mu_med=0.173
+Step  6000/8000 | tot=9.9473e-03 | data=9.5719e-04 | mom=9.974e-05 eng=7.591e-05 sym=8.272e-05 sim=3.949e-06 rad=0.000e+00 | Q_c=11947.3 kW | mu_med=0.130
+Step  7000/8000 | tot=9.5737e-03 | data=9.1443e-04 | mom=1.169e-04 eng=7.960e-05 sym=9.297e-05 sim=2.326e-06 rad=0.000e+00 | Q_c=11849.5 kW | mu_med=0.100
+Step  8000/8000 | tot=9.4001e-03 | data=8.9300e-04 | mom=1.382e-04 eng=1.012e-04 sym=9.651e-05 sim=4.171e-06 rad=0.000e+00 | Q_c=11804.4 kW | mu_med=0.085
+Training completed in 80.2s.
+
+=== PINN centerline development ===
+  z=8.05 m | T=713.05 K | w=13.050 m/s
+  z=10.00 m | T=584.95 K | w=12.130 m/s
+  z=11.95 m | T=508.93 K | w=11.427 m/s
+W1209 20:38:54.098354   14845 pjrt_executable.cc:642] Assume version compatibility. PjRt-IFRT does not track XLA executable versions.
+W1209 20:38:54.827592   14845 pjrt_executable.cc:642] Assume version compatibility. PjRt-IFRT does not track XLA executable versions.
+
+=== Full Unseen 3D Volume Validation [single_sweep_symmetry] ===
+  U-vel | All RMSE:   0.18 m/s | Core (dT>20K) RMSE:   0.26 m/s, MAE:   0.19 m/s
+  V-vel | All RMSE:   0.18 m/s | Core (dT>20K) RMSE:   0.25 m/s, MAE:   0.18 m/s
+  W-vel | All RMSE:   0.53 m/s | Core (dT>20K) RMSE:   0.67 m/s, MAE:   0.53 m/s
+  Temp  | All RMSE:  11.75 K | Core (dT>20K) RMSE:  18.65 K, MAE:  14.75 K
+
+=== Fire HRR Recovery (Blind to True HRR During Training) ===
+  FDS Mean Q_c(z) [8-12m] :  10899.0 kW  (FDS Q_CONV = 10793.8 kW)
+  PINN Mean Q_c(z)[8-12m] :  11803.5 kW  (std across z = 112.6 kW)
+  PINN Inferred Total HRR :  14359.5 kW  (FDS HRR = 13343.7 kW, err = +7.61%)
+
+Saved comparison plot to:
+  /home/prestonp0111/pinn_plume/pinn_vs_fds_certec04_single_sweep_symmetry_sim_seed42.png
+  /mnt/d/Program Files/CFD_Project_V2/CFD_Project/CERTEC_04_D3/pinn_vs_fds_certec04_single_sweep_symmetry_sim_seed42.png

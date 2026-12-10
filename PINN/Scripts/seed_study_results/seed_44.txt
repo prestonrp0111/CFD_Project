@@ -1,0 +1,45 @@
+Scenario: 'single_sweep_symmetry' | noise_u=0.2 m/s, noise_T=3.0 K, z_levels=[10.0]
+W20261209 20:40:55.558394 132360351211840 agent.cpp:608] sysfs nodes path '/sys/class/kfd/kfd/topology/nodes' does not exist
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to gpu.
+JAX devices: [RocmDevice(id=0)]
+Synthetic drone samples: 92 points (0.03% of 294,400 voxels)
+Estimated plume center: x=0.068, y=0.000 m
+Symmetry loss weight: 1.0
+Similarity loss weight: 1.0
+All lateral boundaries: True
+Flux loss weight: 0.0; viscosity regularization: 0.0
+Similarity reference: z=10.00 m; virtual origin=0.00 m
+Radial similarity loss weight: 0.0
+
+Compiling/loading JIT training step...
+Step 1 ready in 23.5s. Starting training loop...
+Step     1/8000 | tot=4.9156e+00 | data=4.9098e-01 | mom=2.010e-04 eng=3.388e-06 sym=1.465e-05 sim=1.761e-04 rad=0.000e+00 | Q_c= 1169.4 kW | mu_med=0.370
+Step  1000/8000 | tot=1.7541e-02 | data=1.6830e-03 | mom=1.204e-04 eng=1.721e-04 sym=1.621e-04 sim=1.254e-05 rad=0.000e+00 | Q_c=11789.6 kW | mu_med=0.346
+Step  2000/8000 | tot=1.6318e-02 | data=1.5705e-03 | mom=1.737e-04 eng=1.289e-04 sym=1.261e-04 sim=1.763e-05 rad=0.000e+00 | Q_c=11431.8 kW | mu_med=0.232
+Step  3000/8000 | tot=1.3806e-02 | data=1.3375e-03 | mom=1.308e-04 eng=5.550e-05 sym=1.292e-04 sim=4.237e-06 rad=0.000e+00 | Q_c=11517.9 kW | mu_med=0.148
+Step  4000/8000 | tot=1.3333e-02 | data=1.2909e-03 | mom=1.344e-04 eng=5.716e-05 sym=1.060e-04 sim=2.575e-06 rad=0.000e+00 | Q_c=11565.3 kW | mu_med=0.126
+Step  5000/8000 | tot=1.2817e-02 | data=1.2424e-03 | mom=1.117e-04 eng=4.955e-05 sym=9.626e-05 sim=6.552e-06 rad=0.000e+00 | Q_c=11578.1 kW | mu_med=0.110
+Step  6000/8000 | tot=1.2218e-02 | data=1.1807e-03 | mom=1.271e-04 eng=4.925e-05 sym=9.245e-05 sim=2.375e-06 rad=0.000e+00 | Q_c=11598.5 kW | mu_med=0.099
+Step  7000/8000 | tot=1.1806e-02 | data=1.1395e-03 | mom=1.371e-04 eng=5.334e-05 sym=7.951e-05 sim=2.535e-06 rad=0.000e+00 | Q_c=11583.6 kW | mu_med=0.079
+Step  8000/8000 | tot=1.1572e-02 | data=1.1165e-03 | mom=1.359e-04 eng=5.767e-05 sym=8.027e-05 sim=2.234e-06 rad=0.000e+00 | Q_c=11553.8 kW | mu_med=0.065
+Training completed in 80.8s.
+
+=== PINN centerline development ===
+  z=8.05 m | T=711.01 K | w=13.011 m/s
+  z=10.00 m | T=583.87 K | w=12.078 m/s
+  z=11.95 m | T=508.55 K | w=11.367 m/s
+
+=== Full Unseen 3D Volume Validation [single_sweep_symmetry] ===
+  U-vel | All RMSE:   0.20 m/s | Core (dT>20K) RMSE:   0.28 m/s, MAE:   0.21 m/s
+  V-vel | All RMSE:   0.22 m/s | Core (dT>20K) RMSE:   0.25 m/s, MAE:   0.19 m/s
+  W-vel | All RMSE:   0.47 m/s | Core (dT>20K) RMSE:   0.65 m/s, MAE:   0.50 m/s
+  Temp  | All RMSE:  11.19 K | Core (dT>20K) RMSE:  18.46 K, MAE:  14.46 K
+
+=== Fire HRR Recovery (Blind to True HRR During Training) ===
+  FDS Mean Q_c(z) [8-12m] :  10899.0 kW  (FDS Q_CONV = 10793.8 kW)
+  PINN Mean Q_c(z)[8-12m] :  11547.4 kW  (std across z = 137.5 kW)
+  PINN Inferred Total HRR :  14047.9 kW  (FDS HRR = 13343.7 kW, err = +5.28%)
+
+Saved comparison plot to:
+  /home/prestonp0111/pinn_plume/pinn_vs_fds_certec04_single_sweep_symmetry_sim_seed44.png
+  /mnt/d/Program Files/CFD_Project_V2/CFD_Project/CERTEC_04_D3/pinn_vs_fds_certec04_single_sweep_symmetry_sim_seed44.png
