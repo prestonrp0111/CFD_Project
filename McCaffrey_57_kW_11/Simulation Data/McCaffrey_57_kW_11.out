@@ -7588,3 +7588,1822 @@ STOP: FDS stopped by user (CHID: McCaffrey_57_kW_11)
  Job TITLE        : McCaffrey, NBSIR 79-1910, 57.5 kW Natural Gas
  Job ID string    : McCaffrey_57_kW_11
 
+       Time Step     7400   December  9, 2026  17:34:28
+       Step Size:  0.281E-02 s, Total Time:   20.55261 s
+       Pressure Iterations: 10
+       Maximum Velocity Error:  0.48E-01 on Mesh 1 at (56,57,15)
+       Maximum Pressure Error:  0.22E+05 on Mesh 1 at (55,59,12)
+       Maximum CFL Number    :  0.94E+00 on Mesh 3 at (56,57,8)
+       Maximum VN Number     :  0.27E+00 on Mesh 3 at (55,55,10)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.25E+00 at (59,59,15)
+       Max divergence:  0.27E+02 at (52,56,12)
+       Min divergence: -0.36E+01 at (55,56,13)
+       Max VN number :  0.79E-01 at (59,59,15)
+       Mesh    2
+       Max CFL number:  0.76E+00 at (56,56,13)
+       Max divergence:  0.24E+02 at (56,56,13)
+       Min divergence: -0.38E+01 at (52,59,2)
+       Max VN number :  0.16E+00 at (57,54,14)
+       Mesh    3
+       Max CFL number:  0.94E+00 at (56,57,8)
+       Max divergence:  0.20E+02 at (52,58,14)
+       Min divergence: -0.82E+01 at (51,58,14)
+       Max VN number :  0.27E+00 at (55,55,10)
+       Mesh    4
+       Max CFL number:  0.86E+00 at (59,59,4)
+       Max divergence:  0.33E+02 at (56,59,2)
+       Min divergence: -0.95E+01 at (61,58,9)
+       Max VN number :  0.23E+00 at (58,60,4)
+       Mesh    5
+       Max CFL number:  0.64E+00 at (57,56,1)
+       Max divergence:  0.21E+01 at (58,57,3)
+       Min divergence: -0.35E+01 at (58,59,3)
+       Max VN number :  0.14E+00 at (58,59,3)
+       Mesh    6
+       Max CFL number:  0.73E+00 at (52,52,13)
+       Max divergence:  0.19E+01 at (55,57,8)
+       Min divergence: -0.21E+01 at (56,50,10)
+       Max VN number :  0.14E+00 at (47,54,6)
+       Mesh    7
+       Max CFL number:  0.76E+00 at (54,53,7)
+       Max divergence:  0.36E+01 at (49,55,11)
+       Min divergence: -0.43E+01 at (48,56,11)
+       Max VN number :  0.22E+00 at (51,51,7)
+       Mesh    8
+       Max CFL number:  0.74E+00 at (56,64,5)
+       Max divergence:  0.37E+01 at (52,68,1)
+       Min divergence: -0.22E+01 at (55,62,10)
+       Max VN number :  0.16E+00 at (55,64,7)
+ 
+       Time Step     7500   December  9, 2026  17:36:54
+       Step Size:  0.324E-02 s, Total Time:   20.84311 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.13E-01 on Mesh 2 at (55,53,15)
+       Maximum Pressure Error:  0.14E+05 on Mesh 3 at (53,55,11)
+       Maximum CFL Number    :  0.95E+00 on Mesh 3 at (54,54,9)
+       Maximum VN Number     :  0.43E+00 on Mesh 3 at (53,55,10)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.34E+00 at (54,58,15)
+       Max divergence:  0.22E+02 at (51,60,12)
+       Min divergence: -0.30E+01 at (55,54,13)
+       Max VN number :  0.65E-01 at (59,60,15)
+       Mesh    2
+       Max CFL number:  0.79E+00 at (58,56,13)
+       Max divergence:  0.25E+02 at (57,56,15)
+       Min divergence: -0.62E+01 at (52,57,9)
+       Max VN number :  0.23E+00 at (59,56,12)
+       Mesh    3
+       Max CFL number:  0.95E+00 at (54,54,9)
+       Max divergence:  0.20E+02 at (55,56,2)
+       Min divergence: -0.26E+02 at (53,55,11)
+       Max VN number :  0.43E+00 at (53,55,10)
+       Mesh    4
+       Max CFL number:  0.71E+00 at (60,55,15)
+       Max divergence:  0.48E+01 at (54,60,5)
+       Min divergence: -0.59E+01 at (55,60,4)
+       Max VN number :  0.18E+00 at (55,60,4)
+       Mesh    5
+       Max CFL number:  0.77E+00 at (60,54,5)
+       Max divergence:  0.37E+01 at (59,60,15)
+       Min divergence: -0.29E+01 at (69,61,15)
+       Max VN number :  0.18E+00 at (59,60,15)
+       Mesh    6
+       Max CFL number:  0.73E+00 at (60,58,6)
+       Max divergence:  0.37E+01 at (65,58,2)
+       Min divergence: -0.40E+01 at (63,58,9)
+       Max VN number :  0.18E+00 at (60,56,14)
+       Mesh    7
+       Max CFL number:  0.61E+00 at (52,56,3)
+       Max divergence:  0.13E+01 at (51,56,5)
+       Min divergence: -0.22E+01 at (55,60,2)
+       Max VN number :  0.13E+00 at (55,60,2)
+       Mesh    8
+       Max CFL number:  0.67E+00 at (55,51,12)
+       Max divergence:  0.80E+00 at (45,54,9)
+       Min divergence: -0.93E+00 at (42,56,7)
+       Max VN number :  0.13E+00 at (55,60,14)
+ 
+       Time Step     7600   December  9, 2026  17:39:16
+       Step Size:  0.236E-02 s, Total Time:   21.07502 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.81E-02 on Mesh 5 at (55,50,15)
+       Maximum Pressure Error:  0.64E+04 on Mesh 5 at (55,56,7)
+       Maximum CFL Number    :  0.89E+00 on Mesh 5 at (55,55,6)
+       Maximum VN Number     :  0.20E+00 on Mesh 5 at (55,55,5)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (54,59,15)
+       Max divergence:  0.24E+02 at (61,53,12)
+       Min divergence: -0.32E+01 at (60,60,15)
+       Max VN number :  0.60E-01 at (60,60,15)
+       Mesh    2
+       Max CFL number:  0.53E+00 at (54,57,13)
+       Max divergence:  0.19E+02 at (55,57,15)
+       Min divergence: -0.83E+01 at (59,53,5)
+       Max VN number :  0.12E+00 at (54,57,13)
+       Mesh    3
+       Max CFL number:  0.80E+00 at (54,57,10)
+       Max divergence:  0.19E+02 at (54,57,12)
+       Min divergence: -0.85E+01 at (55,58,8)
+       Max VN number :  0.17E+00 at (55,58,7)
+       Mesh    4
+       Max CFL number:  0.79E+00 at (55,56,15)
+       Max divergence:  0.69E+01 at (54,52,1)
+       Min divergence: -0.82E+01 at (57,58,1)
+       Max VN number :  0.18E+00 at (57,59,3)
+       Mesh    5
+       Max CFL number:  0.89E+00 at (55,55,6)
+       Max divergence:  0.11E+02 at (53,50,14)
+       Min divergence: -0.11E+02 at (52,51,14)
+       Max VN number :  0.20E+00 at (55,55,5)
+       Mesh    6
+       Max CFL number:  0.58E+00 at (51,53,1)
+       Max divergence:  0.11E+02 at (51,52,1)
+       Min divergence: -0.81E+01 at (51,53,1)
+       Max VN number :  0.16E+00 at (54,50,1)
+       Mesh    7
+       Max CFL number:  0.43E+00 at (61,59,8)
+       Max divergence:  0.18E+01 at (68,54,5)
+       Min divergence: -0.24E+01 at (59,65,4)
+       Max VN number :  0.10E+00 at (59,63,7)
+       Mesh    8
+       Max CFL number:  0.42E+00 at (54,54,5)
+       Max divergence:  0.71E+00 at (51,61,6)
+       Min divergence: -0.78E+00 at (62,57,1)
+       Max VN number :  0.74E-01 at (51,50,4)
+ 
+       Time Step     7700   December  9, 2026  17:41:44
+       Step Size:  0.247E-02 s, Total Time:   21.33578 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.90E-02 on Mesh 3 at (56,54,15)
+       Maximum Pressure Error:  0.99E+04 on Mesh 5 at (55,57,3)
+       Maximum CFL Number    :  0.92E+00 on Mesh 3 at (57,55,12)
+       Maximum VN Number     :  0.25E+00 on Mesh 4 at (56,53,5)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.21E+00 at (58,53,15)
+       Max divergence:  0.23E+02 at (60,51,12)
+       Min divergence: -0.39E+01 at (51,61,15)
+       Max VN number :  0.66E-01 at (52,59,14)
+       Mesh    2
+       Max CFL number:  0.67E+00 at (58,56,14)
+       Max divergence:  0.19E+02 at (58,56,9)
+       Min divergence: -0.74E+01 at (59,59,4)
+       Max VN number :  0.12E+00 at (58,55,15)
+       Mesh    3
+       Max CFL number:  0.92E+00 at (57,55,12)
+       Max divergence:  0.20E+02 at (58,56,1)
+       Min divergence: -0.79E+01 at (55,57,13)
+       Max VN number :  0.19E+00 at (58,56,1)
+       Mesh    4
+       Max CFL number:  0.84E+00 at (57,55,1)
+       Max divergence:  0.33E+02 at (55,55,3)
+       Min divergence: -0.12E+02 at (56,53,6)
+       Max VN number :  0.25E+00 at (56,53,5)
+       Mesh    5
+       Max CFL number:  0.80E+00 at (55,57,3)
+       Max divergence:  0.95E+01 at (52,59,1)
+       Min divergence: -0.68E+01 at (54,58,5)
+       Max VN number :  0.20E+00 at (55,57,2)
+       Mesh    6
+       Max CFL number:  0.54E+00 at (56,53,7)
+       Max divergence:  0.22E+01 at (57,56,2)
+       Min divergence: -0.22E+01 at (56,48,8)
+       Max VN number :  0.15E+00 at (47,49,13)
+       Mesh    7
+       Max CFL number:  0.60E+00 at (48,50,3)
+       Max divergence:  0.27E+01 at (53,46,14)
+       Min divergence: -0.30E+01 at (52,46,14)
+       Max VN number :  0.15E+00 at (52,46,13)
+       Mesh    8
+       Max CFL number:  0.51E+00 at (56,53,1)
+       Max divergence:  0.24E+01 at (53,50,1)
+       Min divergence: -0.18E+01 at (54,50,1)
+       Max VN number :  0.11E+00 at (58,53,2)
+ 
+       Time Step     7800   December  9, 2026  17:44:05
+       Step Size:  0.292E-02 s, Total Time:   21.58094 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.12E-01 on Mesh 3 at (59,57,15)
+       Maximum Pressure Error:  0.68E+04 on Mesh 3 at (56,55,8)
+       Maximum CFL Number    :  0.94E+00 on Mesh 6 at (55,52,4)
+       Maximum VN Number     :  0.27E+00 on Mesh 6 at (55,52,3)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.29E+00 at (55,58,15)
+       Max divergence:  0.25E+02 at (61,52,12)
+       Min divergence: -0.49E+01 at (52,60,15)
+       Max VN number :  0.92E-01 at (60,51,15)
+       Mesh    2
+       Max CFL number:  0.73E+00 at (56,59,14)
+       Max divergence:  0.14E+02 at (57,58,14)
+       Min divergence: -0.52E+01 at (53,54,6)
+       Max VN number :  0.22E+00 at (56,59,14)
+       Mesh    3
+       Max CFL number:  0.92E+00 at (56,57,13)
+       Max divergence:  0.27E+02 at (57,54,4)
+       Min divergence: -0.10E+02 at (54,54,8)
+       Max VN number :  0.20E+00 at (55,57,8)
+       Mesh    4
+       Max CFL number:  0.80E+00 at (58,58,1)
+       Max divergence:  0.11E+02 at (56,58,1)
+       Min divergence: -0.75E+01 at (59,57,5)
+       Max VN number :  0.19E+00 at (59,58,1)
+       Mesh    5
+       Max CFL number:  0.82E+00 at (55,54,13)
+       Max divergence:  0.40E+01 at (51,53,6)
+       Min divergence: -0.37E+01 at (51,52,7)
+       Max VN number :  0.17E+00 at (54,51,15)
+       Mesh    6
+       Max CFL number:  0.94E+00 at (55,52,4)
+       Max divergence:  0.46E+01 at (55,51,4)
+       Min divergence: -0.73E+01 at (55,52,4)
+       Max VN number :  0.27E+00 at (55,52,3)
+       Mesh    7
+       Max CFL number:  0.66E+00 at (57,55,1)
+       Max divergence:  0.14E+01 at (63,60,2)
+       Min divergence: -0.24E+01 at (53,61,6)
+       Max VN number :  0.13E+00 at (53,61,6)
+       Mesh    8
+       Max CFL number:  0.62E+00 at (50,47,13)
+       Max divergence:  0.99E+00 at (54,44,4)
+       Min divergence: -0.11E+01 at (49,46,2)
+       Max VN number :  0.13E+00 at (42,49,9)
+ 
+       Time Step     7900   December  9, 2026  17:46:26
+       Step Size:  0.277E-02 s, Total Time:   21.82685 s
+       Pressure Iterations: 8
+       Maximum Velocity Error:  0.79E-02 on Mesh 4 at (62,58,15)
+       Maximum Pressure Error:  0.63E+04 on Mesh 5 at (62,58,3)
+       Maximum CFL Number    :  0.87E+00 on Mesh 4 at (54,57,4)
+       Maximum VN Number     :  0.23E+00 on Mesh 5 at (62,57,4)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.29E+00 at (58,53,15)
+       Max divergence:  0.23E+02 at (52,52,13)
+       Min divergence: -0.30E+01 at (54,58,14)
+       Max VN number :  0.81E-01 at (59,60,13)
+       Mesh    2
+       Max CFL number:  0.58E+00 at (57,56,15)
+       Max divergence:  0.18E+02 at (58,55,8)
+       Min divergence: -0.73E+01 at (58,59,9)
+       Max VN number :  0.15E+00 at (53,55,10)
+       Mesh    3
+       Max CFL number:  0.84E+00 at (55,57,14)
+       Max divergence:  0.13E+02 at (58,56,2)
+       Min divergence: -0.71E+01 at (52,56,11)
+       Max VN number :  0.19E+00 at (55,57,14)
+       Mesh    4
+       Max CFL number:  0.87E+00 at (54,57,4)
+       Max divergence:  0.76E+01 at (53,55,3)
+       Min divergence: -0.78E+01 at (54,57,4)
+       Max VN number :  0.23E+00 at (54,57,3)
+       Mesh    5
+       Max CFL number:  0.85E+00 at (58,59,7)
+       Max divergence:  0.90E+01 at (61,55,3)
+       Min divergence: -0.88E+01 at (62,57,5)
+       Max VN number :  0.23E+00 at (62,57,4)
+       Mesh    6
+       Max CFL number:  0.75E+00 at (56,57,1)
+       Max divergence:  0.44E+01 at (56,58,2)
+       Min divergence: -0.41E+01 at (56,57,1)
+       Max VN number :  0.13E+00 at (56,57,1)
+       Mesh    7
+       Max CFL number:  0.59E+00 at (60,60,12)
+       Max divergence:  0.13E+01 at (53,62,5)
+       Min divergence: -0.20E+01 at (52,62,4)
+       Max VN number :  0.14E+00 at (52,62,4)
+       Mesh    8
+       Max CFL number:  0.62E+00 at (54,56,1)
+       Max divergence:  0.20E+01 at (58,47,8)
+       Min divergence: -0.20E+01 at (57,48,10)
+       Max VN number :  0.12E+00 at (48,55,2)
+ 
+       Time Step     8000   December  9, 2026  17:48:38
+       Step Size:  0.269E-02 s, Total Time:   22.11351 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.78E-02 on Mesh 4 at (51,55,15)
+       Maximum Pressure Error:  0.64E+04 on Mesh 4 at (55,56,14)
+       Maximum CFL Number    :  0.97E+00 on Mesh 4 at (55,55,2)
+       Maximum VN Number     :  0.23E+00 on Mesh 4 at (59,57,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.28E+00 at (53,59,15)
+       Max divergence:  0.28E+02 at (61,53,12)
+       Min divergence: -0.32E+01 at (54,56,15)
+       Max VN number :  0.94E-01 at (59,53,12)
+       Mesh    2
+       Max CFL number:  0.68E+00 at (56,57,15)
+       Max divergence:  0.20E+02 at (55,56,7)
+       Min divergence: -0.64E+01 at (54,54,12)
+       Max VN number :  0.17E+00 at (56,57,14)
+       Mesh    3
+       Max CFL number:  0.75E+00 at (58,56,13)
+       Max divergence:  0.14E+02 at (56,57,7)
+       Min divergence: -0.78E+01 at (62,59,14)
+       Max VN number :  0.20E+00 at (56,57,7)
+       Mesh    4
+       Max CFL number:  0.97E+00 at (55,55,2)
+       Max divergence:  0.95E+01 at (56,54,8)
+       Min divergence: -0.80E+01 at (59,61,3)
+       Max VN number :  0.23E+00 at (59,57,2)
+       Mesh    5
+       Max CFL number:  0.68E+00 at (51,55,1)
+       Max divergence:  0.76E+01 at (51,57,4)
+       Min divergence: -0.62E+01 at (52,57,4)
+       Max VN number :  0.18E+00 at (52,56,4)
+       Mesh    6
+       Max CFL number:  0.60E+00 at (59,57,9)
+       Max divergence:  0.22E+01 at (57,58,14)
+       Min divergence: -0.20E+01 at (65,57,14)
+       Max VN number :  0.13E+00 at (58,57,13)
+       Mesh    7
+       Max CFL number:  0.55E+00 at (52,56,15)
+       Max divergence:  0.12E+01 at (53,53,15)
+       Min divergence: -0.14E+01 at (45,57,13)
+       Max VN number :  0.11E+00 at (49,57,12)
+       Mesh    8
+       Max CFL number:  0.58E+00 at (53,56,2)
+       Max divergence:  0.20E+01 at (62,58,9)
+       Min divergence: -0.19E+01 at (61,59,9)
+       Max VN number :  0.14E+00 at (61,59,8)
+ 
+       Time Step     8100   December  9, 2026  17:50:51
+       Step Size:  0.249E-02 s, Total Time:   22.38757 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.91E-02 on Mesh 3 at (58,56,15)
+       Maximum Pressure Error:  0.78E+04 on Mesh 4 at (58,55,4)
+       Maximum CFL Number    :  0.85E+00 on Mesh 3 at (54,54,11)
+       Maximum VN Number     :  0.24E+00 on Mesh 3 at (56,57,1)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.20E+00 at (57,54,15)
+       Max divergence:  0.24E+02 at (61,61,12)
+       Min divergence: -0.62E+01 at (60,59,15)
+       Max VN number :  0.76E-01 at (61,51,14)
+       Mesh    2
+       Max CFL number:  0.66E+00 at (56,54,15)
+       Max divergence:  0.19E+02 at (56,58,3)
+       Min divergence: -0.59E+01 at (52,60,2)
+       Max VN number :  0.15E+00 at (56,57,15)
+       Mesh    3
+       Max CFL number:  0.85E+00 at (54,54,11)
+       Max divergence:  0.26E+02 at (56,57,1)
+       Min divergence: -0.79E+01 at (60,56,12)
+       Max VN number :  0.24E+00 at (56,57,1)
+       Mesh    4
+       Max CFL number:  0.74E+00 at (58,55,3)
+       Max divergence:  0.23E+02 at (57,53,5)
+       Min divergence: -0.11E+02 at (55,60,7)
+       Max VN number :  0.21E+00 at (56,60,4)
+       Mesh    5
+       Max CFL number:  0.60E+00 at (55,56,10)
+       Max divergence:  0.29E+01 at (59,57,1)
+       Min divergence: -0.24E+01 at (57,58,8)
+       Max VN number :  0.16E+00 at (59,57,1)
+       Mesh    6
+       Max CFL number:  0.62E+00 at (52,51,8)
+       Max divergence:  0.53E+01 at (50,57,14)
+       Min divergence: -0.54E+01 at (50,56,14)
+       Max VN number :  0.17E+00 at (51,51,8)
+       Mesh    7
+       Max CFL number:  0.64E+00 at (57,55,6)
+       Max divergence:  0.36E+01 at (53,53,4)
+       Min divergence: -0.48E+01 at (52,55,5)
+       Max VN number :  0.14E+00 at (55,54,8)
+       Mesh    8
+       Max CFL number:  0.52E+00 at (55,57,3)
+       Max divergence:  0.65E+00 at (54,57,1)
+       Min divergence: -0.11E+01 at (56,57,3)
+       Max VN number :  0.11E+00 at (55,57,2)
+ 
+       Time Step     8200   December  9, 2026  17:53:02
+       Step Size:  0.285E-02 s, Total Time:   22.64211 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.11E-01 on Mesh 4 at (55,59,0)
+       Maximum Pressure Error:  0.89E+04 on Mesh 3 at (55,54,12)
+       Maximum CFL Number    :  0.83E+00 on Mesh 3 at (55,54,11)
+       Maximum VN Number     :  0.27E+00 on Mesh 3 at (55,54,11)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.32E+00 at (57,54,15)
+       Max divergence:  0.22E+02 at (60,51,12)
+       Min divergence: -0.28E+01 at (55,57,13)
+       Max VN number :  0.89E-01 at (53,53,15)
+       Mesh    2
+       Max CFL number:  0.64E+00 at (59,55,12)
+       Max divergence:  0.27E+02 at (57,57,15)
+       Min divergence: -0.51E+01 at (53,59,2)
+       Max VN number :  0.19E+00 at (59,56,13)
+       Mesh    3
+       Max CFL number:  0.83E+00 at (55,54,11)
+       Max divergence:  0.41E+02 at (57,58,1)
+       Min divergence: -0.12E+02 at (55,54,12)
+       Max VN number :  0.27E+00 at (55,54,11)
+       Mesh    4
+       Max CFL number:  0.69E+00 at (56,60,1)
+       Max divergence:  0.11E+02 at (55,59,2)
+       Min divergence: -0.68E+01 at (55,58,2)
+       Max VN number :  0.19E+00 at (56,60,1)
+       Mesh    5
+       Max CFL number:  0.82E+00 at (55,52,9)
+       Max divergence:  0.36E+01 at (54,59,9)
+       Min divergence: -0.49E+01 at (51,54,6)
+       Max VN number :  0.19E+00 at (51,54,6)
+       Mesh    6
+       Max CFL number:  0.78E+00 at (62,57,10)
+       Max divergence:  0.59E+01 at (61,56,12)
+       Min divergence: -0.65E+01 at (61,55,11)
+       Max VN number :  0.18E+00 at (60,58,12)
+       Mesh    7
+       Max CFL number:  0.61E+00 at (46,53,14)
+       Max divergence:  0.21E+01 at (54,58,1)
+       Min divergence: -0.14E+01 at (55,59,1)
+       Max VN number :  0.15E+00 at (54,58,1)
+       Mesh    8
+       Max CFL number:  0.53E+00 at (52,52,10)
+       Max divergence:  0.16E+01 at (51,50,8)
+       Min divergence: -0.90E+00 at (44,52,3)
+       Max VN number :  0.13E+00 at (52,60,12)
+ 
+       Time Step     8300   December  9, 2026  17:55:12
+       Step Size:  0.276E-02 s, Total Time:   22.89424 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.96E-02 on Mesh 4 at (60,53,15)
+       Maximum Pressure Error:  0.32E+04 on Mesh 4 at (60,54,6)
+       Maximum CFL Number    :  0.90E+00 on Mesh 4 at (60,54,7)
+       Maximum VN Number     :  0.26E+00 on Mesh 4 at (60,54,7)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.33E+00 at (59,53,15)
+       Max divergence:  0.21E+02 at (59,54,13)
+       Min divergence: -0.37E+01 at (54,55,14)
+       Max VN number :  0.75E-01 at (59,53,15)
+       Mesh    2
+       Max CFL number:  0.59E+00 at (56,58,10)
+       Max divergence:  0.30E+02 at (55,58,9)
+       Min divergence: -0.84E+01 at (55,59,15)
+       Max VN number :  0.16E+00 at (53,55,10)
+       Mesh    3
+       Max CFL number:  0.64E+00 at (56,55,6)
+       Max divergence:  0.72E+01 at (54,59,1)
+       Min divergence: -0.89E+01 at (56,56,9)
+       Max VN number :  0.14E+00 at (57,57,15)
+       Mesh    4
+       Max CFL number:  0.90E+00 at (60,54,7)
+       Max divergence:  0.81E+01 at (58,54,14)
+       Min divergence: -0.70E+01 at (60,53,15)
+       Max VN number :  0.26E+00 at (60,54,7)
+       Mesh    5
+       Max CFL number:  0.79E+00 at (54,52,2)
+       Max divergence:  0.54E+01 at (50,60,6)
+       Min divergence: -0.80E+01 at (54,64,5)
+       Max VN number :  0.23E+00 at (57,53,2)
+       Mesh    6
+       Max CFL number:  0.79E+00 at (58,55,12)
+       Max divergence:  0.28E+01 at (52,55,1)
+       Min divergence: -0.37E+01 at (55,57,8)
+       Max VN number :  0.18E+00 at (55,57,7)
+       Mesh    7
+       Max CFL number:  0.65E+00 at (56,52,2)
+       Max divergence:  0.16E+01 at (53,49,4)
+       Min divergence: -0.17E+01 at (52,50,5)
+       Max VN number :  0.14E+00 at (52,50,5)
+       Mesh    8
+       Max CFL number:  0.58E+00 at (64,60,8)
+       Max divergence:  0.26E+01 at (61,58,10)
+       Min divergence: -0.23E+01 at (63,59,11)
+       Max VN number :  0.18E+00 at (64,60,7)
+ 
+       Time Step     8400   December  9, 2026  17:57:26
+       Step Size:  0.249E-02 s, Total Time:   23.16968 s
+       Pressure Iterations: 5
+       Maximum Velocity Error:  0.13E-01 on Mesh 4 at (61,55,15)
+       Maximum Pressure Error:  0.40E+04 on Mesh 4 at (54,57,12)
+       Maximum CFL Number    :  0.89E+00 on Mesh 4 at (54,57,4)
+       Maximum VN Number     :  0.24E+00 on Mesh 4 at (54,60,10)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (54,54,15)
+       Max divergence:  0.20E+02 at (51,51,12)
+       Min divergence: -0.29E+01 at (58,58,13)
+       Max VN number :  0.69E-01 at (59,52,15)
+       Mesh    2
+       Max CFL number:  0.60E+00 at (55,55,15)
+       Max divergence:  0.15E+02 at (56,57,8)
+       Min divergence: -0.62E+01 at (59,52,2)
+       Max VN number :  0.13E+00 at (55,55,15)
+       Mesh    3
+       Max CFL number:  0.76E+00 at (54,57,13)
+       Max divergence:  0.92E+01 at (57,57,9)
+       Min divergence: -0.86E+01 at (57,56,9)
+       Max VN number :  0.17E+00 at (55,55,1)
+       Mesh    4
+       Max CFL number:  0.89E+00 at (54,57,4)
+       Max divergence:  0.73E+01 at (57,61,2)
+       Min divergence: -0.87E+01 at (54,59,12)
+       Max VN number :  0.24E+00 at (54,60,10)
+       Mesh    5
+       Max CFL number:  0.59E+00 at (61,58,1)
+       Max divergence:  0.61E+01 at (61,59,3)
+       Min divergence: -0.79E+01 at (61,57,5)
+       Max VN number :  0.16E+00 at (61,57,5)
+       Mesh    6
+       Max CFL number:  0.52E+00 at (57,56,14)
+       Max divergence:  0.17E+01 at (58,55,14)
+       Min divergence: -0.22E+01 at (50,67,10)
+       Max VN number :  0.13E+00 at (59,55,6)
+       Mesh    7
+       Max CFL number:  0.53E+00 at (54,54,8)
+       Max divergence:  0.25E+01 at (51,49,3)
+       Min divergence: -0.28E+01 at (54,65,1)
+       Max VN number :  0.11E+00 at (54,54,7)
+       Mesh    8
+       Max CFL number:  0.50E+00 at (64,50,11)
+       Max divergence:  0.13E+01 at (63,56,10)
+       Min divergence: -0.13E+01 at (63,55,10)
+       Max VN number :  0.12E+00 at (65,54,5)
+ 
+       Time Step     8500   December  9, 2026  17:59:49
+       Step Size:  0.266E-02 s, Total Time:   23.45023 s
+       Pressure Iterations: 8
+       Maximum Velocity Error:  0.64E-02 on Mesh 3 at (56,53,15)
+       Maximum Pressure Error:  0.11E+05 on Mesh 4 at (55,53,2)
+       Maximum CFL Number    :  0.90E+00 on Mesh 4 at (55,53,2)
+       Maximum VN Number     :  0.34E+00 on Mesh 4 at (55,53,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.23E+00 at (54,54,15)
+       Max divergence:  0.21E+02 at (61,60,12)
+       Min divergence: -0.28E+01 at (60,60,15)
+       Max VN number :  0.75E-01 at (57,53,12)
+       Mesh    2
+       Max CFL number:  0.79E+00 at (58,55,12)
+       Max divergence:  0.23E+02 at (58,55,12)
+       Min divergence: -0.47E+01 at (54,59,2)
+       Max VN number :  0.15E+00 at (59,56,14)
+       Mesh    3
+       Max CFL number:  0.76E+00 at (58,55,1)
+       Max divergence:  0.21E+02 at (55,56,9)
+       Min divergence: -0.10E+02 at (60,57,11)
+       Max VN number :  0.18E+00 at (59,55,2)
+       Mesh    4
+       Max CFL number:  0.90E+00 at (55,53,2)
+       Max divergence:  0.11E+02 at (56,55,3)
+       Min divergence: -0.94E+01 at (55,53,3)
+       Max VN number :  0.34E+00 at (55,53,2)
+       Mesh    5
+       Max CFL number:  0.75E+00 at (55,55,2)
+       Max divergence:  0.31E+01 at (50,56,14)
+       Min divergence: -0.32E+01 at (55,55,2)
+       Max VN number :  0.15E+00 at (63,55,2)
+       Mesh    6
+       Max CFL number:  0.63E+00 at (57,56,2)
+       Max divergence:  0.25E+01 at (63,57,12)
+       Min divergence: -0.32E+01 at (53,53,3)
+       Max VN number :  0.13E+00 at (65,53,8)
+       Mesh    7
+       Max CFL number:  0.45E+00 at (48,65,5)
+       Max divergence:  0.18E+01 at (56,54,1)
+       Min divergence: -0.13E+01 at (57,55,1)
+       Max VN number :  0.98E-01 at (45,64,6)
+       Mesh    8
+       Max CFL number:  0.46E+00 at (58,54,12)
+       Max divergence:  0.86E+00 at (68,60,12)
+       Min divergence: -0.16E+01 at (50,46,4)
+       Max VN number :  0.12E+00 at (50,46,3)
+ 
+       Time Step     8600   December  9, 2026  18:02:15
+       Step Size:  0.278E-02 s, Total Time:   23.70254 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.87E-02 on Mesh 3 at (56,54,15)
+       Maximum Pressure Error:  0.10E+05 on Mesh 3 at (57,58,5)
+       Maximum CFL Number    :  0.80E+00 on Mesh 5 at (59,52,6)
+       Maximum VN Number     :  0.22E+00 on Mesh 3 at (57,58,4)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.29E+00 at (55,54,15)
+       Max divergence:  0.23E+02 at (52,61,12)
+       Min divergence: -0.33E+01 at (56,55,14)
+       Max VN number :  0.75E-01 at (51,61,14)
+       Mesh    2
+       Max CFL number:  0.65E+00 at (56,54,14)
+       Max divergence:  0.27E+02 at (58,56,5)
+       Min divergence: -0.55E+01 at (59,52,10)
+       Max VN number :  0.15E+00 at (58,56,5)
+       Mesh    3
+       Max CFL number:  0.78E+00 at (57,58,4)
+       Max divergence:  0.17E+02 at (54,56,6)
+       Min divergence: -0.91E+01 at (55,53,4)
+       Max VN number :  0.22E+00 at (57,58,4)
+       Mesh    4
+       Max CFL number:  0.78E+00 at (59,57,8)
+       Max divergence:  0.65E+01 at (59,54,1)
+       Min divergence: -0.61E+01 at (57,54,2)
+       Max VN number :  0.19E+00 at (61,55,2)
+       Mesh    5
+       Max CFL number:  0.80E+00 at (59,52,6)
+       Max divergence:  0.42E+01 at (57,55,1)
+       Min divergence: -0.85E+01 at (50,51,9)
+       Max VN number :  0.22E+00 at (50,51,9)
+       Mesh    6
+       Max CFL number:  0.78E+00 at (56,57,4)
+       Max divergence:  0.10E+02 at (54,60,3)
+       Min divergence: -0.54E+01 at (55,60,3)
+       Max VN number :  0.19E+00 at (54,60,3)
+       Mesh    7
+       Max CFL number:  0.64E+00 at (61,56,5)
+       Max divergence:  0.16E+01 at (54,62,10)
+       Min divergence: -0.20E+01 at (53,60,12)
+       Max VN number :  0.14E+00 at (54,56,2)
+       Mesh    8
+       Max CFL number:  0.57E+00 at (56,59,3)
+       Max divergence:  0.10E+01 at (61,57,6)
+       Min divergence: -0.12E+01 at (61,56,6)
+       Max VN number :  0.11E+00 at (56,58,6)
+ 
+       Time Step     8700   December  9, 2026  18:05:04
+       Step Size:  0.251E-02 s, Total Time:   23.96939 s
+       Pressure Iterations: 8
+       Maximum Velocity Error:  0.81E-02 on Mesh 4 at (55,56,15)
+       Maximum Pressure Error:  0.60E+04 on Mesh 5 at (56,55,5)
+       Maximum CFL Number    :  0.87E+00 on Mesh 5 at (56,54,1)
+       Maximum VN Number     :  0.22E+00 on Mesh 5 at (54,57,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.27E+00 at (55,58,15)
+       Max divergence:  0.24E+02 at (61,51,12)
+       Min divergence: -0.58E+01 at (59,52,15)
+       Max VN number :  0.92E-01 at (60,53,15)
+       Mesh    2
+       Max CFL number:  0.49E+00 at (57,55,14)
+       Max divergence:  0.15E+02 at (55,54,12)
+       Min divergence: -0.56E+01 at (51,61,1)
+       Max VN number :  0.13E+00 at (55,54,12)
+       Mesh    3
+       Max CFL number:  0.71E+00 at (54,57,15)
+       Max divergence:  0.13E+02 at (56,56,4)
+       Min divergence: -0.73E+01 at (55,58,7)
+       Max VN number :  0.18E+00 at (51,56,14)
+       Mesh    4
+       Max CFL number:  0.81E+00 at (55,53,8)
+       Max divergence:  0.74E+01 at (52,57,2)
+       Min divergence: -0.85E+01 at (56,50,12)
+       Max VN number :  0.19E+00 at (55,53,8)
+       Mesh    5
+       Max CFL number:  0.87E+00 at (56,54,1)
+       Max divergence:  0.95E+01 at (55,55,5)
+       Min divergence: -0.85E+01 at (52,53,7)
+       Max VN number :  0.22E+00 at (54,57,2)
+       Mesh    6
+       Max CFL number:  0.65E+00 at (59,61,1)
+       Max divergence:  0.19E+01 at (53,60,4)
+       Min divergence: -0.23E+01 at (59,60,1)
+       Max VN number :  0.12E+00 at (57,57,6)
+       Mesh    7
+       Max CFL number:  0.55E+00 at (52,54,15)
+       Max divergence:  0.20E+01 at (57,59,14)
+       Min divergence: -0.18E+01 at (49,56,2)
+       Max VN number :  0.13E+00 at (52,47,4)
+       Mesh    8
+       Max CFL number:  0.61E+00 at (60,57,6)
+       Max divergence:  0.13E+01 at (44,59,5)
+       Min divergence: -0.14E+01 at (54,58,1)
+       Max VN number :  0.12E+00 at (59,60,5)
+ 
+       Time Step     8800   December  9, 2026  18:07:28
+       Step Size:  0.246E-02 s, Total Time:   24.23028 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.12E-01 on Mesh 4 at (56,53,15)
+       Maximum Pressure Error:  0.11E+05 on Mesh 5 at (57,52,4)
+       Maximum CFL Number    :  0.95E+00 on Mesh 4 at (58,55,6)
+       Maximum VN Number     :  0.22E+00 on Mesh 3 at (54,57,3)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.24E+00 at (57,57,15)
+       Max divergence:  0.27E+02 at (51,52,12)
+       Min divergence: -0.53E+01 at (51,61,15)
+       Max VN number :  0.73E-01 at (51,61,15)
+       Mesh    2
+       Max CFL number:  0.60E+00 at (54,57,13)
+       Max divergence:  0.20E+02 at (57,58,10)
+       Min divergence: -0.53E+01 at (51,61,1)
+       Max VN number :  0.16E+00 at (57,58,9)
+       Mesh    3
+       Max CFL number:  0.79E+00 at (55,58,15)
+       Max divergence:  0.30E+02 at (54,57,3)
+       Min divergence: -0.84E+01 at (55,61,15)
+       Max VN number :  0.22E+00 at (54,57,3)
+       Mesh    4
+       Max CFL number:  0.95E+00 at (58,55,6)
+       Max divergence:  0.13E+02 at (57,57,1)
+       Min divergence: -0.91E+01 at (57,57,9)
+       Max VN number :  0.21E+00 at (57,57,1)
+       Mesh    5
+       Max CFL number:  0.92E+00 at (57,52,4)
+       Max divergence:  0.13E+02 at (59,52,3)
+       Min divergence: -0.80E+01 at (58,52,3)
+       Max VN number :  0.21E+00 at (56,52,6)
+       Mesh    6
+       Max CFL number:  0.55E+00 at (54,57,3)
+       Max divergence:  0.26E+01 at (49,52,13)
+       Min divergence: -0.25E+01 at (62,57,10)
+       Max VN number :  0.14E+00 at (50,51,12)
+       Mesh    7
+       Max CFL number:  0.54E+00 at (56,50,7)
+       Max divergence:  0.24E+01 at (53,55,1)
+       Min divergence: -0.27E+01 at (50,53,1)
+       Max VN number :  0.12E+00 at (59,48,15)
+       Mesh    8
+       Max CFL number:  0.46E+00 at (51,57,14)
+       Max divergence:  0.13E+01 at (54,50,4)
+       Min divergence: -0.16E+01 at (59,47,1)
+       Max VN number :  0.11E+00 at (59,48,1)
+ 
+       Time Step     8900   December  9, 2026  18:09:39
+       Step Size:  0.258E-02 s, Total Time:   24.48463 s
+       Pressure Iterations: 8
+       Maximum Velocity Error:  0.79E-02 on Mesh 3 at (55,54,15)
+       Maximum Pressure Error:  0.62E+04 on Mesh 3 at (57,54,8)
+       Maximum CFL Number    :  0.85E+00 on Mesh 4 at (55,54,1)
+       Maximum VN Number     :  0.21E+00 on Mesh 3 at (57,54,7)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.30E+00 at (55,58,15)
+       Max divergence:  0.21E+02 at (52,61,12)
+       Min divergence: -0.34E+01 at (54,58,13)
+       Max VN number :  0.61E-01 at (52,61,14)
+       Mesh    2
+       Max CFL number:  0.60E+00 at (57,53,15)
+       Max divergence:  0.23E+02 at (58,54,14)
+       Min divergence: -0.55E+01 at (61,53,14)
+       Max VN number :  0.12E+00 at (54,57,8)
+       Mesh    3
+       Max CFL number:  0.78E+00 at (54,56,13)
+       Max divergence:  0.29E+02 at (57,56,1)
+       Min divergence: -0.88E+01 at (56,55,13)
+       Max VN number :  0.21E+00 at (57,54,7)
+       Mesh    4
+       Max CFL number:  0.85E+00 at (55,54,1)
+       Max divergence:  0.12E+02 at (56,55,8)
+       Min divergence: -0.77E+01 at (54,54,9)
+       Max VN number :  0.21E+00 at (55,54,1)
+       Mesh    5
+       Max CFL number:  0.60E+00 at (58,55,3)
+       Max divergence:  0.29E+01 at (60,57,11)
+       Min divergence: -0.58E+01 at (60,61,4)
+       Max VN number :  0.16E+00 at (60,61,3)
+       Mesh    6
+       Max CFL number:  0.68E+00 at (61,53,12)
+       Max divergence:  0.27E+01 at (61,50,10)
+       Min divergence: -0.52E+01 at (62,52,15)
+       Max VN number :  0.18E+00 at (61,53,13)
+       Mesh    7
+       Max CFL number:  0.64E+00 at (58,53,5)
+       Max divergence:  0.19E+01 at (51,63,13)
+       Min divergence: -0.32E+01 at (59,51,8)
+       Max VN number :  0.15E+00 at (59,50,4)
+       Mesh    8
+       Max CFL number:  0.62E+00 at (54,55,5)
+       Max divergence:  0.20E+01 at (51,57,2)
+       Min divergence: -0.24E+01 at (63,61,3)
+       Max VN number :  0.13E+00 at (63,61,2)
+ 
+       Time Step     9000   December  9, 2026  18:11:50
+       Step Size:  0.303E-02 s, Total Time:   24.74793 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.13E-01 on Mesh 5 at (54,50,0)
+       Maximum Pressure Error:  0.44E+04 on Mesh 3 at (54,58,12)
+       Maximum CFL Number    :  0.85E+00 on Mesh 3 at (54,58,12)
+       Maximum VN Number     :  0.25E+00 on Mesh 5 at (54,50,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.31E+00 at (59,54,15)
+       Max divergence:  0.22E+02 at (52,61,12)
+       Min divergence: -0.32E+01 at (56,54,13)
+       Max VN number :  0.79E-01 at (52,54,15)
+       Mesh    2
+       Max CFL number:  0.74E+00 at (53,56,15)
+       Max divergence:  0.36E+02 at (57,57,7)
+       Min divergence: -0.49E+01 at (54,53,6)
+       Max VN number :  0.17E+00 at (53,55,15)
+       Mesh    3
+       Max CFL number:  0.85E+00 at (54,58,12)
+       Max divergence:  0.11E+02 at (54,55,1)
+       Min divergence: -0.10E+02 at (54,58,12)
+       Max VN number :  0.20E+00 at (56,61,15)
+       Mesh    4
+       Max CFL number:  0.79E+00 at (55,53,13)
+       Max divergence:  0.65E+01 at (55,49,15)
+       Min divergence: -0.60E+01 at (54,49,15)
+       Max VN number :  0.20E+00 at (58,49,13)
+       Mesh    5
+       Max CFL number:  0.84E+00 at (51,51,1)
+       Max divergence:  0.57E+01 at (55,50,2)
+       Min divergence: -0.75E+01 at (54,50,3)
+       Max VN number :  0.25E+00 at (54,50,2)
+       Mesh    6
+       Max CFL number:  0.74E+00 at (56,58,2)
+       Max divergence:  0.30E+01 at (60,60,11)
+       Min divergence: -0.28E+01 at (59,61,11)
+       Max VN number :  0.17E+00 at (56,62,11)
+       Mesh    7
+       Max CFL number:  0.53E+00 at (58,50,15)
+       Max divergence:  0.74E+00 at (59,50,6)
+       Min divergence: -0.82E+00 at (58,53,8)
+       Max VN number :  0.12E+00 at (51,50,14)
+       Mesh    8
+       Max CFL number:  0.58E+00 at (56,55,14)
+       Max divergence:  0.11E+01 at (52,51,2)
+       Min divergence: -0.97E+00 at (60,56,11)
+       Max VN number :  0.13E+00 at (55,50,11)
+ 
+       Time Step     9100   December  9, 2026  18:14:00
+       Step Size:  0.263E-02 s, Total Time:   25.02357 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.11E-01 on Mesh 4 at (56,54,0)
+       Maximum Pressure Error:  0.46E+04 on Mesh 4 at (51,53,7)
+       Maximum CFL Number    :  0.89E+00 on Mesh 3 at (57,54,14)
+       Maximum VN Number     :  0.27E+00 on Mesh 4 at (52,54,6)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.24E+00 at (57,58,15)
+       Max divergence:  0.21E+02 at (51,60,12)
+       Min divergence: -0.32E+01 at (52,53,15)
+       Max VN number :  0.74E-01 at (58,59,15)
+       Mesh    2
+       Max CFL number:  0.65E+00 at (54,54,11)
+       Max divergence:  0.16E+02 at (56,53,6)
+       Min divergence: -0.64E+01 at (53,59,5)
+       Max VN number :  0.17E+00 at (52,55,15)
+       Mesh    3
+       Max CFL number:  0.89E+00 at (57,54,14)
+       Max divergence:  0.22E+02 at (53,54,1)
+       Min divergence: -0.83E+01 at (52,55,1)
+       Max VN number :  0.19E+00 at (52,55,1)
+       Mesh    4
+       Max CFL number:  0.86E+00 at (56,54,2)
+       Max divergence:  0.13E+02 at (52,54,7)
+       Min divergence: -0.87E+01 at (56,56,15)
+       Max VN number :  0.27E+00 at (52,54,6)
+       Mesh    5
+       Max CFL number:  0.73E+00 at (55,54,1)
+       Max divergence:  0.11E+02 at (56,54,1)
+       Min divergence: -0.68E+01 at (54,54,2)
+       Max VN number :  0.19E+00 at (54,54,2)
+       Mesh    6
+       Max CFL number:  0.60E+00 at (51,53,11)
+       Max divergence:  0.13E+01 at (51,56,13)
+       Min divergence: -0.17E+01 at (52,48,11)
+       Max VN number :  0.11E+00 at (52,49,11)
+       Mesh    7
+       Max CFL number:  0.50E+00 at (51,51,1)
+       Max divergence:  0.15E+01 at (54,65,10)
+       Min divergence: -0.15E+01 at (55,66,10)
+       Max VN number :  0.11E+00 at (50,50,2)
+       Mesh    8
+       Max CFL number:  0.43E+00 at (62,55,3)
+       Max divergence:  0.10E+01 at (63,57,4)
+       Min divergence: -0.18E+01 at (64,58,3)
+       Max VN number :  0.88E-01 at (62,55,3)
+ 
+       Time Step     9200   December  9, 2026  18:16:11
+       Step Size:  0.260E-02 s, Total Time:   25.30143 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.92E-02 on Mesh 3 at (55,52,15)
+       Maximum Pressure Error:  0.12E+05 on Mesh 4 at (58,54,5)
+       Maximum CFL Number    :  0.87E+00 on Mesh 4 at (57,54,3)
+       Maximum VN Number     :  0.24E+00 on Mesh 4 at (58,54,4)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (54,54,15)
+       Max divergence:  0.21E+02 at (60,51,12)
+       Min divergence: -0.33E+01 at (59,58,12)
+       Max VN number :  0.81E-01 at (57,55,12)
+       Mesh    2
+       Max CFL number:  0.76E+00 at (57,57,14)
+       Max divergence:  0.25E+02 at (54,56,6)
+       Min divergence: -0.71E+01 at (59,52,2)
+       Max VN number :  0.16E+00 at (54,55,13)
+       Mesh    3
+       Max CFL number:  0.78E+00 at (57,57,2)
+       Max divergence:  0.19E+02 at (58,53,12)
+       Min divergence: -0.13E+02 at (61,56,13)
+       Max VN number :  0.24E+00 at (61,56,12)
+       Mesh    4
+       Max CFL number:  0.87E+00 at (57,54,3)
+       Max divergence:  0.21E+02 at (57,54,4)
+       Min divergence: -0.86E+01 at (60,56,1)
+       Max VN number :  0.24E+00 at (58,54,4)
+       Mesh    5
+       Max CFL number:  0.76E+00 at (52,57,1)
+       Max divergence:  0.32E+01 at (52,56,4)
+       Min divergence: -0.64E+01 at (53,57,6)
+       Max VN number :  0.19E+00 at (51,57,1)
+       Mesh    6
+       Max CFL number:  0.54E+00 at (60,58,5)
+       Max divergence:  0.25E+01 at (64,60,7)
+       Min divergence: -0.26E+01 at (60,54,8)
+       Max VN number :  0.15E+00 at (57,48,1)
+       Mesh    7
+       Max CFL number:  0.55E+00 at (56,63,1)
+       Max divergence:  0.20E+01 at (53,61,8)
+       Min divergence: -0.16E+01 at (52,57,4)
+       Max VN number :  0.13E+00 at (57,60,2)
+       Mesh    8
+       Max CFL number:  0.46E+00 at (52,53,13)
+       Max divergence:  0.62E+00 at (58,59,9)
+       Min divergence: -0.73E+00 at (56,60,12)
+       Max VN number :  0.11E+00 at (48,53,14)
+ 
+       Time Step     9300   December  9, 2026  18:18:26
+       Step Size:  0.308E-02 s, Total Time:   25.57506 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.12E-01 on Mesh 2 at (55,54,15)
+       Maximum Pressure Error:  0.73E+04 on Mesh 3 at (56,56,9)
+       Maximum CFL Number    :  0.89E+00 on Mesh 7 at (55,56,12)
+       Maximum VN Number     :  0.21E+00 on Mesh 3 at (56,56,8)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.36E+00 at (54,57,15)
+       Max divergence:  0.22E+02 at (58,60,12)
+       Min divergence: -0.30E+01 at (54,57,13)
+       Max VN number :  0.71E-01 at (59,61,13)
+       Mesh    2
+       Max CFL number:  0.71E+00 at (57,53,12)
+       Max divergence:  0.28E+02 at (56,57,14)
+       Min divergence: -0.83E+01 at (57,53,11)
+       Max VN number :  0.18E+00 at (56,53,13)
+       Mesh    3
+       Max CFL number:  0.86E+00 at (56,56,8)
+       Max divergence:  0.31E+02 at (56,56,8)
+       Min divergence: -0.11E+02 at (52,56,10)
+       Max VN number :  0.21E+00 at (56,56,8)
+       Mesh    4
+       Max CFL number:  0.73E+00 at (53,60,4)
+       Max divergence:  0.41E+01 at (57,61,12)
+       Min divergence: -0.47E+01 at (58,60,13)
+       Max VN number :  0.17E+00 at (55,60,11)
+       Mesh    5
+       Max CFL number:  0.69E+00 at (57,54,15)
+       Max divergence:  0.32E+01 at (56,51,10)
+       Min divergence: -0.32E+01 at (59,50,11)
+       Max VN number :  0.17E+00 at (56,50,7)
+       Mesh    6
+       Max CFL number:  0.79E+00 at (53,58,13)
+       Max divergence:  0.30E+01 at (49,61,14)
+       Min divergence: -0.33E+01 at (49,64,5)
+       Max VN number :  0.20E+00 at (47,51,1)
+       Mesh    7
+       Max CFL number:  0.89E+00 at (55,56,12)
+       Max divergence:  0.27E+01 at (51,54,3)
+       Min divergence: -0.32E+01 at (51,58,8)
+       Max VN number :  0.20E+00 at (51,58,7)
+       Mesh    8
+       Max CFL number:  0.57E+00 at (52,60,2)
+       Max divergence:  0.83E+00 at (67,63,1)
+       Min divergence: -0.13E+01 at (66,63,1)
+       Max VN number :  0.14E+00 at (45,60,4)
+ 
+       Time Step     9400   December  9, 2026  18:20:46
+       Step Size:  0.314E-02 s, Total Time:   25.85444 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.11E-01 on Mesh 4 at (57,52,15)
+       Maximum Pressure Error:  0.44E+04 on Mesh 2 at (57,56,12)
+       Maximum CFL Number    :  0.98E+00 on Mesh 4 at (59,55,10)
+       Maximum VN Number     :  0.29E+00 on Mesh 4 at (60,54,11)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.33E+00 at (54,57,15)
+       Max divergence:  0.20E+02 at (52,61,12)
+       Min divergence: -0.29E+01 at (54,58,13)
+       Max VN number :  0.77E-01 at (52,52,13)
+       Mesh    2
+       Max CFL number:  0.69E+00 at (55,54,15)
+       Max divergence:  0.25E+02 at (58,55,10)
+       Min divergence: -0.47E+01 at (58,53,14)
+       Max VN number :  0.16E+00 at (54,59,6)
+       Mesh    3
+       Max CFL number:  0.74E+00 at (55,54,2)
+       Max divergence:  0.13E+02 at (54,52,5)
+       Min divergence: -0.86E+01 at (52,54,5)
+       Max VN number :  0.20E+00 at (52,54,5)
+       Mesh    4
+       Max CFL number:  0.98E+00 at (59,55,10)
+       Max divergence:  0.51E+01 at (59,55,12)
+       Min divergence: -0.47E+01 at (58,57,3)
+       Max VN number :  0.29E+00 at (60,54,11)
+       Mesh    5
+       Max CFL number:  0.77E+00 at (56,52,1)
+       Max divergence:  0.76E+01 at (54,50,1)
+       Min divergence: -0.64E+01 at (57,53,7)
+       Max VN number :  0.19E+00 at (57,53,6)
+       Mesh    6
+       Max CFL number:  0.68E+00 at (57,56,7)
+       Max divergence:  0.27E+01 at (60,55,3)
+       Min divergence: -0.23E+01 at (61,57,1)
+       Max VN number :  0.17E+00 at (60,58,5)
+       Mesh    7
+       Max CFL number:  0.50E+00 at (56,50,1)
+       Max divergence:  0.10E+01 at (51,58,8)
+       Min divergence: -0.97E+00 at (49,55,12)
+       Max VN number :  0.14E+00 at (49,55,11)
+       Mesh    8
+       Max CFL number:  0.66E+00 at (54,58,10)
+       Max divergence:  0.85E+00 at (62,60,14)
+       Min divergence: -0.98E+00 at (60,47,10)
+       Max VN number :  0.15E+00 at (48,57,6)
+ 
+       Time Step     9500   December  9, 2026  18:23:21
+       Step Size:  0.249E-02 s, Total Time:   26.12898 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.12E-01 on Mesh 4 at (50,54,15)
+       Maximum Pressure Error:  0.58E+04 on Mesh 3 at (58,55,11)
+       Maximum CFL Number    :  0.80E+00 on Mesh 5 at (58,55,12)
+       Maximum VN Number     :  0.26E+00 on Mesh 3 at (57,58,12)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.23E+00 at (53,58,15)
+       Max divergence:  0.23E+02 at (51,58,12)
+       Min divergence: -0.43E+01 at (52,51,15)
+       Max VN number :  0.76E-01 at (52,51,15)
+       Mesh    2
+       Max CFL number:  0.51E+00 at (57,56,12)
+       Max divergence:  0.20E+02 at (55,55,8)
+       Min divergence: -0.87E+01 at (60,52,3)
+       Max VN number :  0.12E+00 at (54,54,11)
+       Mesh    3
+       Max CFL number:  0.80E+00 at (58,55,11)
+       Max divergence:  0.27E+02 at (57,58,12)
+       Min divergence: -0.11E+02 at (56,54,8)
+       Max VN number :  0.26E+00 at (57,58,12)
+       Mesh    4
+       Max CFL number:  0.80E+00 at (56,56,1)
+       Max divergence:  0.82E+01 at (54,52,15)
+       Min divergence: -0.90E+01 at (59,58,3)
+       Max VN number :  0.21E+00 at (59,56,2)
+       Mesh    5
+       Max CFL number:  0.80E+00 at (58,55,12)
+       Max divergence:  0.80E+01 at (55,52,1)
+       Min divergence: -0.79E+01 at (49,54,3)
+       Max VN number :  0.18E+00 at (49,54,3)
+       Mesh    6
+       Max CFL number:  0.55E+00 at (60,56,1)
+       Max divergence:  0.20E+01 at (58,45,15)
+       Min divergence: -0.18E+01 at (51,46,9)
+       Max VN number :  0.13E+00 at (52,57,3)
+       Mesh    7
+       Max CFL number:  0.45E+00 at (56,56,5)
+       Max divergence:  0.15E+01 at (63,55,5)
+       Min divergence: -0.16E+01 at (65,53,5)
+       Max VN number :  0.90E-01 at (66,53,4)
+       Mesh    8
+       Max CFL number:  0.43E+00 at (49,54,12)
+       Max divergence:  0.69E+00 at (50,59,4)
+       Min divergence: -0.73E+00 at (45,55,4)
+       Max VN number :  0.88E-01 at (53,50,10)
+ 
+       Time Step     9600   December  9, 2026  18:25:42
+       Step Size:  0.258E-02 s, Total Time:   26.39405 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.12E-01 on Mesh 3 at (55,57,15)
+       Maximum Pressure Error:  0.79E+04 on Mesh 4 at (53,55,10)
+       Maximum CFL Number    :  0.89E+00 on Mesh 4 at (55,57,1)
+       Maximum VN Number     :  0.26E+00 on Mesh 3 at (60,56,7)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.26E+00 at (54,57,15)
+       Max divergence:  0.22E+02 at (60,60,13)
+       Min divergence: -0.34E+01 at (54,54,13)
+       Max VN number :  0.72E-01 at (53,52,15)
+       Mesh    2
+       Max CFL number:  0.63E+00 at (57,55,14)
+       Max divergence:  0.17E+02 at (53,56,5)
+       Min divergence: -0.64E+01 at (54,60,9)
+       Max VN number :  0.12E+00 at (53,57,5)
+       Mesh    3
+       Max CFL number:  0.87E+00 at (55,57,15)
+       Max divergence:  0.21E+02 at (55,53,1)
+       Min divergence: -0.15E+02 at (60,56,7)
+       Max VN number :  0.26E+00 at (60,56,7)
+       Mesh    4
+       Max CFL number:  0.89E+00 at (55,57,1)
+       Max divergence:  0.84E+01 at (52,57,5)
+       Min divergence: -0.16E+02 at (54,55,12)
+       Max VN number :  0.24E+00 at (54,55,11)
+       Mesh    5
+       Max CFL number:  0.74E+00 at (58,56,2)
+       Max divergence:  0.35E+01 at (59,60,3)
+       Min divergence: -0.43E+01 at (58,59,9)
+       Max VN number :  0.17E+00 at (55,55,5)
+       Mesh    6
+       Max CFL number:  0.70E+00 at (51,56,10)
+       Max divergence:  0.15E+01 at (54,51,1)
+       Min divergence: -0.18E+01 at (65,55,3)
+       Max VN number :  0.14E+00 at (56,51,5)
+       Mesh    7
+       Max CFL number:  0.57E+00 at (50,57,1)
+       Max divergence:  0.20E+01 at (50,57,3)
+       Min divergence: -0.25E+01 at (51,58,3)
+       Max VN number :  0.14E+00 at (51,58,2)
+       Mesh    8
+       Max CFL number:  0.53E+00 at (64,55,5)
+       Max divergence:  0.15E+01 at (63,58,2)
+       Min divergence: -0.17E+01 at (64,57,1)
+       Max VN number :  0.13E+00 at (66,55,8)
+ 
+       Time Step     9700   December  9, 2026  18:28:00
+       Step Size:  0.274E-02 s, Total Time:   26.66208 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.11E-01 on Mesh 3 at (57,56,15)
+       Maximum Pressure Error:  0.63E+04 on Mesh 3 at (58,58,5)
+       Maximum CFL Number    :  0.93E+00 on Mesh 3 at (57,58,12)
+       Maximum VN Number     :  0.24E+00 on Mesh 6 at (55,58,6)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.29E+00 at (55,53,14)
+       Max divergence:  0.21E+02 at (61,52,12)
+       Min divergence: -0.26E+01 at (57,55,15)
+       Max VN number :  0.72E-01 at (51,60,14)
+       Mesh    2
+       Max CFL number:  0.67E+00 at (56,58,14)
+       Max divergence:  0.23E+02 at (58,56,11)
+       Min divergence: -0.62E+01 at (59,59,2)
+       Max VN number :  0.12E+00 at (58,53,12)
+       Mesh    3
+       Max CFL number:  0.93E+00 at (57,58,12)
+       Max divergence:  0.18E+02 at (58,58,1)
+       Min divergence: -0.94E+01 at (58,58,14)
+       Max VN number :  0.21E+00 at (57,58,11)
+       Mesh    4
+       Max CFL number:  0.87E+00 at (56,57,1)
+       Max divergence:  0.15E+02 at (56,56,4)
+       Min divergence: -0.14E+02 at (56,56,3)
+       Max VN number :  0.20E+00 at (57,57,2)
+       Mesh    5
+       Max CFL number:  0.75E+00 at (57,54,2)
+       Max divergence:  0.60E+01 at (58,57,7)
+       Min divergence: -0.67E+01 at (58,54,3)
+       Max VN number :  0.22E+00 at (58,54,2)
+       Mesh    6
+       Max CFL number:  0.78E+00 at (55,58,7)
+       Max divergence:  0.44E+01 at (54,59,3)
+       Min divergence: -0.78E+01 at (55,58,7)
+       Max VN number :  0.24E+00 at (55,58,6)
+       Mesh    7
+       Max CFL number:  0.59E+00 at (63,52,13)
+       Max divergence:  0.17E+01 at (61,60,1)
+       Min divergence: -0.26E+01 at (60,59,3)
+       Max VN number :  0.14E+00 at (60,59,2)
+       Mesh    8
+       Max CFL number:  0.53E+00 at (61,52,10)
+       Max divergence:  0.14E+01 at (52,58,9)
+       Min divergence: -0.10E+01 at (71,58,14)
+       Max VN number :  0.11E+00 at (52,58,8)
+ 
+       Time Step     9800   December  9, 2026  18:30:18
+       Step Size:  0.248E-02 s, Total Time:   26.91124 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.11E-01 on Mesh 6 at (54,53,15)
+       Maximum Pressure Error:  0.60E+04 on Mesh 5 at (55,60,9)
+       Maximum CFL Number    :  0.80E+00 on Mesh 4 at (54,61,15)
+       Maximum VN Number     :  0.21E+00 on Mesh 4 at (54,61,15)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.27E+00 at (59,54,15)
+       Max divergence:  0.22E+02 at (54,53,13)
+       Min divergence: -0.36E+01 at (61,51,15)
+       Max VN number :  0.66E-01 at (59,59,15)
+       Mesh    2
+       Max CFL number:  0.56E+00 at (57,57,15)
+       Max divergence:  0.24E+02 at (57,55,10)
+       Min divergence: -0.86E+01 at (60,54,9)
+       Max VN number :  0.13E+00 at (60,54,8)
+       Mesh    3
+       Max CFL number:  0.76E+00 at (55,57,14)
+       Max divergence:  0.12E+02 at (55,56,6)
+       Min divergence: -0.68E+01 at (57,57,5)
+       Max VN number :  0.16E+00 at (55,55,6)
+       Mesh    4
+       Max CFL number:  0.80E+00 at (54,61,15)
+       Max divergence:  0.12E+02 at (59,58,10)
+       Min divergence: -0.11E+02 at (61,57,9)
+       Max VN number :  0.21E+00 at (54,61,15)
+       Mesh    5
+       Max CFL number:  0.79E+00 at (54,61,1)
+       Max divergence:  0.87E+01 at (53,61,3)
+       Min divergence: -0.65E+01 at (54,61,1)
+       Max VN number :  0.19E+00 at (54,61,1)
+       Mesh    6
+       Max CFL number:  0.76E+00 at (57,58,10)
+       Max divergence:  0.43E+01 at (58,59,3)
+       Min divergence: -0.52E+01 at (59,60,1)
+       Max VN number :  0.18E+00 at (59,59,2)
+       Mesh    7
+       Max CFL number:  0.71E+00 at (54,55,8)
+       Max divergence:  0.43E+01 at (54,50,3)
+       Min divergence: -0.57E+01 at (55,50,4)
+       Max VN number :  0.18E+00 at (55,50,3)
+       Mesh    8
+       Max CFL number:  0.55E+00 at (53,55,3)
+       Max divergence:  0.17E+01 at (56,53,8)
+       Min divergence: -0.18E+01 at (48,50,3)
+       Max VN number :  0.11E+00 at (55,52,4)
+ 
+       Time Step     9900   December  9, 2026  18:32:44
+       Step Size:  0.267E-02 s, Total Time:   27.19155 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.78E-02 on Mesh 2 at (55,58,15)
+       Maximum Pressure Error:  0.59E+04 on Mesh 4 at (58,49,4)
+       Maximum CFL Number    :  0.99E+00 on Mesh 3 at (57,54,13)
+       Maximum VN Number     :  0.24E+00 on Mesh 3 at (57,54,13)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (57,55,15)
+       Max divergence:  0.26E+02 at (59,51,12)
+       Min divergence: -0.27E+01 at (56,60,15)
+       Max VN number :  0.73E-01 at (55,59,15)
+       Mesh    2
+       Max CFL number:  0.82E+00 at (56,56,14)
+       Max divergence:  0.13E+02 at (56,54,6)
+       Min divergence: -0.67E+01 at (59,53,2)
+       Max VN number :  0.14E+00 at (56,56,15)
+       Mesh    3
+       Max CFL number:  0.99E+00 at (57,54,13)
+       Max divergence:  0.12E+02 at (56,57,8)
+       Min divergence: -0.13E+02 at (57,54,14)
+       Max VN number :  0.24E+00 at (57,54,13)
+       Mesh    4
+       Max CFL number:  0.82E+00 at (58,50,1)
+       Max divergence:  0.66E+01 at (58,50,8)
+       Min divergence: -0.73E+01 at (58,50,5)
+       Max VN number :  0.20E+00 at (58,51,7)
+       Mesh    5
+       Max CFL number:  0.67E+00 at (57,57,12)
+       Max divergence:  0.46E+01 at (53,54,7)
+       Min divergence: -0.47E+01 at (52,51,1)
+       Max VN number :  0.21E+00 at (52,51,1)
+       Mesh    6
+       Max CFL number:  0.68E+00 at (59,58,2)
+       Max divergence:  0.26E+01 at (62,60,4)
+       Min divergence: -0.30E+01 at (61,58,8)
+       Max VN number :  0.14E+00 at (60,49,12)
+       Mesh    7
+       Max CFL number:  0.50E+00 at (55,57,11)
+       Max divergence:  0.14E+01 at (58,60,12)
+       Min divergence: -0.25E+01 at (58,61,11)
+       Max VN number :  0.15E+00 at (58,61,10)
+       Mesh    8
+       Max CFL number:  0.64E+00 at (55,58,13)
+       Max divergence:  0.12E+01 at (57,59,15)
+       Min divergence: -0.16E+01 at (55,46,14)
+       Max VN number :  0.15E+00 at (55,46,13)
+ 
+       Time Step    10000   December  9, 2026  18:35:08
+       Step Size:  0.272E-02 s, Total Time:   27.46564 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.12E-01 on Mesh 3 at (56,53,15)
+       Maximum Pressure Error:  0.81E+04 on Mesh 4 at (56,52,2)
+       Maximum CFL Number    :  0.92E+00 on Mesh 3 at (55,50,14)
+       Maximum VN Number     :  0.33E+00 on Mesh 3 at (55,50,14)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.25E+00 at (53,59,15)
+       Max divergence:  0.22E+02 at (51,52,12)
+       Min divergence: -0.45E+01 at (52,53,12)
+       Max VN number :  0.91E-01 at (59,52,12)
+       Mesh    2
+       Max CFL number:  0.67E+00 at (58,57,13)
+       Max divergence:  0.21E+02 at (56,55,15)
+       Min divergence: -0.71E+01 at (59,54,5)
+       Max VN number :  0.14E+00 at (58,58,11)
+       Mesh    3
+       Max CFL number:  0.92E+00 at (55,50,14)
+       Max divergence:  0.43E+02 at (56,55,3)
+       Min divergence: -0.27E+02 at (55,50,15)
+       Max VN number :  0.33E+00 at (55,50,14)
+       Mesh    4
+       Max CFL number:  0.83E+00 at (56,52,1)
+       Max divergence:  0.23E+02 at (55,51,1)
+       Min divergence: -0.17E+02 at (54,51,2)
+       Max VN number :  0.29E+00 at (54,51,2)
+       Mesh    5
+       Max CFL number:  0.68E+00 at (55,60,4)
+       Max divergence:  0.36E+01 at (58,57,1)
+       Min divergence: -0.53E+01 at (60,56,2)
+       Max VN number :  0.17E+00 at (53,48,15)
+       Mesh    6
+       Max CFL number:  0.66E+00 at (52,54,7)
+       Max divergence:  0.24E+01 at (54,47,1)
+       Min divergence: -0.41E+01 at (54,48,2)
+       Max VN number :  0.13E+00 at (55,53,11)
+       Mesh    7
+       Max CFL number:  0.56E+00 at (57,62,15)
+       Max divergence:  0.94E+00 at (50,49,1)
+       Min divergence: -0.12E+01 at (62,42,13)
+       Max VN number :  0.11E+00 at (54,63,9)
+       Mesh    8
+       Max CFL number:  0.54E+00 at (57,62,1)
+       Max divergence:  0.15E+01 at (56,64,5)
+       Min divergence: -0.15E+01 at (55,63,7)
+       Max VN number :  0.12E+00 at (63,63,2)
+ 
+       Time Step    10100   December  9, 2026  18:37:22
+       Step Size:  0.298E-02 s, Total Time:   27.73902 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.86E-02 on Mesh 2 at (56,53,15)
+       Maximum Pressure Error:  0.69E+04 on Mesh 3 at (57,55,8)
+       Maximum CFL Number    :  0.95E+00 on Mesh 3 at (57,55,8)
+       Maximum VN Number     :  0.24E+00 on Mesh 3 at (56,52,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.34E+00 at (54,55,15)
+       Max divergence:  0.23E+02 at (52,61,12)
+       Min divergence: -0.34E+01 at (57,54,13)
+       Max VN number :  0.84E-01 at (59,59,15)
+       Mesh    2
+       Max CFL number:  0.61E+00 at (56,54,12)
+       Max divergence:  0.27E+02 at (55,56,9)
+       Min divergence: -0.89E+01 at (57,51,14)
+       Max VN number :  0.20E+00 at (57,51,14)
+       Mesh    3
+       Max CFL number:  0.95E+00 at (57,55,8)
+       Max divergence:  0.20E+02 at (60,55,2)
+       Min divergence: -0.59E+01 at (54,58,13)
+       Max VN number :  0.24E+00 at (56,52,2)
+       Mesh    4
+       Max CFL number:  0.79E+00 at (57,56,10)
+       Max divergence:  0.79E+01 at (58,54,9)
+       Min divergence: -0.42E+01 at (57,54,9)
+       Max VN number :  0.18E+00 at (54,59,7)
+       Mesh    5
+       Max CFL number:  0.61E+00 at (59,56,5)
+       Max divergence:  0.38E+01 at (52,48,10)
+       Min divergence: -0.50E+01 at (55,47,13)
+       Max VN number :  0.18E+00 at (55,47,12)
+       Mesh    6
+       Max CFL number:  0.58E+00 at (55,52,3)
+       Max divergence:  0.17E+01 at (60,60,9)
+       Min divergence: -0.22E+01 at (61,58,12)
+       Max VN number :  0.17E+00 at (61,48,8)
+       Mesh    7
+       Max CFL number:  0.57E+00 at (59,55,12)
+       Max divergence:  0.13E+01 at (49,47,12)
+       Min divergence: -0.14E+01 at (52,48,7)
+       Max VN number :  0.13E+00 at (59,55,12)
+       Mesh    8
+       Max CFL number:  0.51E+00 at (54,56,6)
+       Max divergence:  0.10E+01 at (60,55,9)
+       Min divergence: -0.89E+00 at (60,54,9)
+       Max VN number :  0.12E+00 at (46,55,4)
+ 
+       Time Step    10200   December  9, 2026  18:39:35
+       Step Size:  0.302E-02 s, Total Time:   28.02218 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.86E-02 on Mesh 3 at (52,56,15)
+       Maximum Pressure Error:  0.38E+04 on Mesh 3 at (56,58,8)
+       Maximum CFL Number    :  0.88E+00 on Mesh 4 at (55,57,5)
+       Maximum VN Number     :  0.24E+00 on Mesh 3 at (58,58,5)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.30E+00 at (59,53,15)
+       Max divergence:  0.22E+02 at (58,53,13)
+       Min divergence: -0.31E+01 at (54,54,13)
+       Max VN number :  0.74E-01 at (59,53,15)
+       Mesh    2
+       Max CFL number:  0.64E+00 at (57,57,15)
+       Max divergence:  0.28E+02 at (55,56,9)
+       Min divergence: -0.69E+01 at (59,53,11)
+       Max VN number :  0.15E+00 at (59,52,12)
+       Mesh    3
+       Max CFL number:  0.84E+00 at (56,55,14)
+       Max divergence:  0.11E+02 at (56,57,3)
+       Min divergence: -0.84E+01 at (58,58,6)
+       Max VN number :  0.24E+00 at (58,58,5)
+       Mesh    4
+       Max CFL number:  0.88E+00 at (55,57,5)
+       Max divergence:  0.64E+01 at (55,55,6)
+       Min divergence: -0.69E+01 at (54,55,6)
+       Max VN number :  0.20E+00 at (55,57,6)
+       Mesh    5
+       Max CFL number:  0.82E+00 at (54,55,9)
+       Max divergence:  0.57E+01 at (59,52,9)
+       Min divergence: -0.54E+01 at (57,53,14)
+       Max VN number :  0.21E+00 at (54,55,9)
+       Mesh    6
+       Max CFL number:  0.72E+00 at (56,49,10)
+       Max divergence:  0.21E+01 at (53,60,2)
+       Min divergence: -0.26E+01 at (52,56,4)
+       Max VN number :  0.18E+00 at (56,49,11)
+       Mesh    7
+       Max CFL number:  0.52E+00 at (55,52,1)
+       Max divergence:  0.10E+01 at (64,54,8)
+       Min divergence: -0.10E+01 at (67,61,7)
+       Max VN number :  0.13E+00 at (66,56,1)
+       Mesh    8
+       Max CFL number:  0.52E+00 at (58,56,12)
+       Max divergence:  0.14E+01 at (56,62,3)
+       Min divergence: -0.10E+01 at (55,61,4)
+       Max VN number :  0.11E+00 at (50,46,2)
+ 
+       Time Step    10300   December  9, 2026  18:41:50
+       Step Size:  0.239E-02 s, Total Time:   28.31976 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.97E-02 on Mesh 3 at (55,55,15)
+       Maximum Pressure Error:  0.64E+04 on Mesh 4 at (56,55,8)
+       Maximum CFL Number    :  0.82E+00 on Mesh 4 at (57,55,5)
+       Maximum VN Number     :  0.25E+00 on Mesh 4 at (57,56,8)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (53,58,15)
+       Max divergence:  0.21E+02 at (51,52,12)
+       Min divergence: -0.22E+01 at (54,54,14)
+       Max VN number :  0.65E-01 at (53,52,14)
+       Mesh    2
+       Max CFL number:  0.51E+00 at (55,55,12)
+       Max divergence:  0.18E+02 at (54,55,5)
+       Min divergence: -0.81E+01 at (58,56,12)
+       Max VN number :  0.14E+00 at (58,56,11)
+       Mesh    3
+       Max CFL number:  0.77E+00 at (57,57,8)
+       Max divergence:  0.14E+02 at (55,55,1)
+       Min divergence: -0.74E+01 at (55,54,3)
+       Max VN number :  0.17E+00 at (58,57,12)
+       Mesh    4
+       Max CFL number:  0.82E+00 at (57,55,5)
+       Max divergence:  0.10E+02 at (55,59,12)
+       Min divergence: -0.98E+01 at (57,56,8)
+       Max VN number :  0.25E+00 at (57,56,8)
+       Mesh    5
+       Max CFL number:  0.56E+00 at (58,58,1)
+       Max divergence:  0.28E+01 at (57,58,1)
+       Min divergence: -0.56E+01 at (58,58,1)
+       Max VN number :  0.12E+00 at (51,55,13)
+       Mesh    6
+       Max CFL number:  0.52E+00 at (57,58,1)
+       Max divergence:  0.15E+01 at (55,58,3)
+       Min divergence: -0.16E+01 at (58,56,5)
+       Max VN number :  0.14E+00 at (64,50,9)
+       Mesh    7
+       Max CFL number:  0.46E+00 at (62,57,14)
+       Max divergence:  0.14E+01 at (52,60,2)
+       Min divergence: -0.14E+01 at (56,62,9)
+       Max VN number :  0.11E+00 at (59,50,8)
+       Mesh    8
+       Max CFL number:  0.46E+00 at (52,51,1)
+       Max divergence:  0.10E+01 at (56,48,5)
+       Min divergence: -0.72E+00 at (58,52,7)
+       Max VN number :  0.11E+00 at (59,53,5)
+ 
+       Time Step    10400   December  9, 2026  18:44:03
+       Step Size:  0.281E-02 s, Total Time:   28.60945 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.13E-01 on Mesh 3 at (50,58,15)
+       Maximum Pressure Error:  0.70E+04 on Mesh 4 at (54,59,1)
+       Maximum CFL Number    :  0.95E+00 on Mesh 3 at (57,56,2)
+       Maximum VN Number     :  0.26E+00 on Mesh 4 at (50,58,2)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.24E+00 at (53,52,15)
+       Max divergence:  0.21E+02 at (52,51,12)
+       Min divergence: -0.21E+01 at (54,53,13)
+       Max VN number :  0.77E-01 at (53,52,15)
+       Mesh    2
+       Max CFL number:  0.75E+00 at (57,55,15)
+       Max divergence:  0.23E+02 at (56,56,13)
+       Min divergence: -0.80E+01 at (53,58,2)
+       Max VN number :  0.18E+00 at (55,54,15)
+       Mesh    3
+       Max CFL number:  0.95E+00 at (57,56,2)
+       Max divergence:  0.27E+02 at (55,57,13)
+       Min divergence: -0.11E+02 at (56,60,14)
+       Max VN number :  0.23E+00 at (54,59,15)
+       Mesh    4
+       Max CFL number:  0.77E+00 at (50,58,2)
+       Max divergence:  0.10E+02 at (54,60,1)
+       Min divergence: -0.13E+02 at (51,58,5)
+       Max VN number :  0.26E+00 at (50,58,2)
+       Mesh    5
+       Max CFL number:  0.73E+00 at (60,55,7)
+       Max divergence:  0.29E+01 at (60,56,13)
+       Min divergence: -0.59E+01 at (60,55,13)
+       Max VN number :  0.19E+00 at (60,55,13)
+       Mesh    6
+       Max CFL number:  0.76E+00 at (54,55,7)
+       Max divergence:  0.34E+01 at (50,57,8)
+       Min divergence: -0.28E+01 at (52,57,13)
+       Max VN number :  0.17E+00 at (53,59,8)
+       Mesh    7
+       Max CFL number:  0.70E+00 at (56,52,1)
+       Max divergence:  0.27E+01 at (57,51,4)
+       Min divergence: -0.25E+01 at (49,54,10)
+       Max VN number :  0.14E+00 at (55,56,2)
+       Mesh    8
+       Max CFL number:  0.57E+00 at (60,60,3)
+       Max divergence:  0.10E+01 at (56,60,3)
+       Min divergence: -0.12E+01 at (57,64,3)
+       Max VN number :  0.12E+00 at (64,51,14)
+ 
+       Time Step    10500   December  9, 2026  18:46:17
+       Step Size:  0.254E-02 s, Total Time:   28.87548 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.12E-01 on Mesh 3 at (56,55,15)
+       Maximum Pressure Error:  0.10E+05 on Mesh 4 at (53,53,1)
+       Maximum CFL Number    :  0.90E+00 on Mesh 4 at (53,53,1)
+       Maximum VN Number     :  0.34E+00 on Mesh 4 at (53,53,1)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.24E+00 at (56,54,15)
+       Max divergence:  0.21E+02 at (52,51,12)
+       Min divergence: -0.32E+01 at (60,60,15)
+       Max VN number :  0.74E-01 at (52,51,14)
+       Mesh    2
+       Max CFL number:  0.62E+00 at (56,58,13)
+       Max divergence:  0.24E+02 at (57,56,15)
+       Min divergence: -0.64E+01 at (56,59,10)
+       Max VN number :  0.16E+00 at (56,58,12)
+       Mesh    3
+       Max CFL number:  0.89E+00 at (53,53,15)
+       Max divergence:  0.27E+02 at (56,57,2)
+       Min divergence: -0.79E+01 at (58,58,4)
+       Max VN number :  0.28E+00 at (53,53,15)
+       Mesh    4
+       Max CFL number:  0.90E+00 at (53,53,1)
+       Max divergence:  0.10E+02 at (54,53,2)
+       Min divergence: -0.97E+01 at (55,54,5)
+       Max VN number :  0.34E+00 at (53,53,1)
+       Mesh    5
+       Max CFL number:  0.66E+00 at (56,56,6)
+       Max divergence:  0.44E+01 at (51,57,13)
+       Min divergence: -0.34E+01 at (50,63,12)
+       Max VN number :  0.17E+00 at (57,58,9)
+       Mesh    6
+       Max CFL number:  0.70E+00 at (60,56,9)
+       Max divergence:  0.49E+01 at (56,53,6)
+       Min divergence: -0.66E+01 at (55,53,5)
+       Max VN number :  0.16E+00 at (60,56,10)
+       Mesh    7
+       Max CFL number:  0.55E+00 at (57,59,6)
+       Max divergence:  0.16E+01 at (60,55,7)
+       Min divergence: -0.14E+01 at (46,51,3)
+       Max VN number :  0.11E+00 at (46,51,3)
+       Mesh    8
+       Max CFL number:  0.54E+00 at (47,49,13)
+       Max divergence:  0.12E+01 at (51,60,8)
+       Min divergence: -0.17E+01 at (49,59,5)
+       Max VN number :  0.14E+00 at (47,49,13)
+ 
+       Time Step    10600   December  9, 2026  18:48:28
+       Step Size:  0.242E-02 s, Total Time:   29.11278 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.13E-01 on Mesh 5 at (56,53,15)
+       Maximum Pressure Error:  0.37E+04 on Mesh 4 at (56,59,4)
+       Maximum CFL Number    :  0.81E+00 on Mesh 5 at (55,54,12)
+       Maximum VN Number     :  0.21E+00 on Mesh 5 at (56,53,14)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.23E+00 at (53,53,15)
+       Max divergence:  0.23E+02 at (52,61,12)
+       Min divergence: -0.29E+01 at (55,58,13)
+       Max VN number :  0.65E-01 at (60,60,14)
+       Mesh    2
+       Max CFL number:  0.52E+00 at (57,56,15)
+       Max divergence:  0.16E+02 at (55,55,13)
+       Min divergence: -0.57E+01 at (52,60,8)
+       Max VN number :  0.12E+00 at (53,58,4)
+       Mesh    3
+       Max CFL number:  0.65E+00 at (57,56,12)
+       Max divergence:  0.97E+01 at (56,56,4)
+       Min divergence: -0.64E+01 at (58,56,12)
+       Max VN number :  0.17E+00 at (59,55,11)
+       Mesh    4
+       Max CFL number:  0.66E+00 at (53,55,12)
+       Max divergence:  0.70E+01 at (54,59,4)
+       Min divergence: -0.70E+01 at (48,56,15)
+       Max VN number :  0.16E+00 at (48,56,14)
+       Mesh    5
+       Max CFL number:  0.81E+00 at (55,54,12)
+       Max divergence:  0.69E+01 at (54,52,10)
+       Min divergence: -0.96E+01 at (55,49,11)
+       Max VN number :  0.21E+00 at (56,53,14)
+       Mesh    6
+       Max CFL number:  0.59E+00 at (60,52,7)
+       Max divergence:  0.35E+01 at (62,49,2)
+       Min divergence: -0.62E+01 at (61,50,4)
+       Max VN number :  0.19E+00 at (61,50,4)
+       Mesh    7
+       Max CFL number:  0.52E+00 at (47,61,4)
+       Max divergence:  0.20E+01 at (61,52,2)
+       Min divergence: -0.22E+01 at (47,61,5)
+       Max VN number :  0.13E+00 at (66,54,11)
+       Mesh    8
+       Max CFL number:  0.46E+00 at (62,55,1)
+       Max divergence:  0.17E+01 at (60,57,9)
+       Min divergence: -0.20E+01 at (60,58,8)
+       Max VN number :  0.96E-01 at (62,55,1)
+ 
+       Time Step    10700   December  9, 2026  18:50:38
+       Step Size:  0.251E-02 s, Total Time:   29.37538 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.70E-02 on Mesh 4 at (58,60,15)
+       Maximum Pressure Error:  0.91E+04 on Mesh 5 at (56,58,6)
+       Maximum CFL Number    :  0.97E+00 on Mesh 4 at (58,57,15)
+       Maximum VN Number     :  0.25E+00 on Mesh 5 at (56,58,5)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.20E+00 at (52,52,14)
+       Max divergence:  0.23E+02 at (51,51,12)
+       Min divergence: -0.49E+01 at (51,61,15)
+       Max VN number :  0.78E-01 at (52,52,15)
+       Mesh    2
+       Max CFL number:  0.67E+00 at (54,56,14)
+       Max divergence:  0.18E+02 at (55,56,5)
+       Min divergence: -0.72E+01 at (51,61,1)
+       Max VN number :  0.18E+00 at (58,56,10)
+       Mesh    3
+       Max CFL number:  0.73E+00 at (54,56,3)
+       Max divergence:  0.77E+01 at (52,56,5)
+       Min divergence: -0.97E+01 at (52,53,9)
+       Max VN number :  0.20E+00 at (57,51,10)
+       Mesh    4
+       Max CFL number:  0.97E+00 at (58,57,15)
+       Max divergence:  0.14E+02 at (57,56,14)
+       Min divergence: -0.81E+01 at (58,57,14)
+       Max VN number :  0.23E+00 at (57,56,13)
+       Mesh    5
+       Max CFL number:  0.89E+00 at (58,58,1)
+       Max divergence:  0.75E+01 at (59,57,1)
+       Min divergence: -0.80E+01 at (56,58,5)
+       Max VN number :  0.25E+00 at (56,58,5)
+       Mesh    6
+       Max CFL number:  0.49E+00 at (49,44,3)
+       Max divergence:  0.15E+01 at (56,47,9)
+       Min divergence: -0.12E+01 at (55,47,9)
+       Max VN number :  0.12E+00 at (54,52,1)
+       Mesh    7
+       Max CFL number:  0.55E+00 at (59,52,11)
+       Max divergence:  0.18E+01 at (59,50,14)
+       Min divergence: -0.18E+01 at (60,56,2)
+       Max VN number :  0.13E+00 at (65,53,13)
+       Mesh    8
+       Max CFL number:  0.53E+00 at (61,58,2)
+       Max divergence:  0.18E+01 at (55,51,3)
+       Min divergence: -0.23E+01 at (64,52,2)
+       Max VN number :  0.13E+00 at (61,58,3)
+ 
+       Time Step    10800   December  9, 2026  18:52:51
+       Step Size:  0.254E-02 s, Total Time:   29.64936 s
+       Pressure Iterations: 6
+       Maximum Velocity Error:  0.13E-01 on Mesh 3 at (55,54,15)
+       Maximum Pressure Error:  0.71E+04 on Mesh 4 at (55,55,8)
+       Maximum CFL Number    :  0.86E+00 on Mesh 4 at (55,55,8)
+       Maximum VN Number     :  0.22E+00 on Mesh 3 at (57,52,8)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.22E+00 at (53,54,15)
+       Max divergence:  0.20E+02 at (51,60,12)
+       Min divergence: -0.28E+01 at (57,55,15)
+       Max VN number :  0.61E-01 at (51,60,14)
+       Mesh    2
+       Max CFL number:  0.70E+00 at (56,55,13)
+       Max divergence:  0.19E+02 at (55,55,1)
+       Min divergence: -0.59E+01 at (53,57,6)
+       Max VN number :  0.13E+00 at (54,57,9)
+       Mesh    3
+       Max CFL number:  0.77E+00 at (55,53,9)
+       Max divergence:  0.16E+02 at (54,56,1)
+       Min divergence: -0.80E+01 at (57,59,13)
+       Max VN number :  0.22E+00 at (57,52,8)
+       Mesh    4
+       Max CFL number:  0.86E+00 at (55,55,8)
+       Max divergence:  0.16E+02 at (56,58,1)
+       Min divergence: -0.12E+02 at (55,56,10)
+       Max VN number :  0.21E+00 at (57,56,10)
+       Mesh    5
+       Max CFL number:  0.55E+00 at (52,56,1)
+       Max divergence:  0.34E+01 at (51,54,2)
+       Min divergence: -0.46E+01 at (52,55,3)
+       Max VN number :  0.15E+00 at (52,55,3)
+       Mesh    6
+       Max CFL number:  0.61E+00 at (62,57,7)
+       Max divergence:  0.22E+01 at (65,58,11)
+       Min divergence: -0.42E+01 at (65,57,11)
+       Max VN number :  0.18E+00 at (65,57,10)
+       Mesh    7
+       Max CFL number:  0.49E+00 at (59,59,1)
+       Max divergence:  0.21E+01 at (50,64,2)
+       Min divergence: -0.31E+01 at (56,62,8)
+       Max VN number :  0.14E+00 at (62,56,1)
+       Mesh    8
+       Max CFL number:  0.42E+00 at (65,58,7)
+       Max divergence:  0.53E+00 at (58,52,1)
+       Min divergence: -0.74E+00 at (67,55,14)
+       Max VN number :  0.88E-01 at (68,62,14)
+ 
+       Time Step    10900   December  9, 2026  18:55:03
+       Step Size:  0.247E-02 s, Total Time:   29.87784 s
+       Pressure Iterations: 7
+       Maximum Velocity Error:  0.90E-02 on Mesh 5 at (55,58,15)
+       Maximum Pressure Error:  0.33E+04 on Mesh 6 at (55,56,10)
+       Maximum CFL Number    :  0.91E+00 on Mesh 6 at (53,58,8)
+       Maximum VN Number     :  0.24E+00 on Mesh 6 at (53,58,7)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.34E+00 at (58,55,15)
+       Max divergence:  0.21E+02 at (51,52,12)
+       Min divergence: -0.38E+01 at (52,59,15)
+       Max VN number :  0.66E-01 at (52,59,15)
+       Mesh    2
+       Max CFL number:  0.53E+00 at (53,56,12)
+       Max divergence:  0.27E+02 at (58,55,5)
+       Min divergence: -0.69E+01 at (60,58,8)
+       Max VN number :  0.15E+00 at (56,53,12)
+       Mesh    3
+       Max CFL number:  0.59E+00 at (53,57,4)
+       Max divergence:  0.22E+02 at (52,55,2)
+       Min divergence: -0.77E+01 at (50,55,1)
+       Max VN number :  0.15E+00 at (53,57,3)
+       Mesh    4
+       Max CFL number:  0.60E+00 at (52,58,9)
+       Max divergence:  0.69E+01 at (60,57,8)
+       Min divergence: -0.61E+01 at (59,57,8)
+       Max VN number :  0.15E+00 at (52,58,9)
+       Mesh    5
+       Max CFL number:  0.73E+00 at (53,58,8)
+       Max divergence:  0.50E+01 at (54,60,13)
+       Min divergence: -0.38E+01 at (52,61,10)
+       Max VN number :  0.18E+00 at (52,59,14)
+       Mesh    6
+       Max CFL number:  0.91E+00 at (53,58,8)
+       Max divergence:  0.50E+01 at (50,55,6)
+       Min divergence: -0.61E+01 at (46,55,5)
+       Max VN number :  0.24E+00 at (53,58,7)
+       Mesh    7
+       Max CFL number:  0.70E+00 at (55,57,4)
+       Max divergence:  0.25E+01 at (56,55,4)
+       Min divergence: -0.41E+01 at (54,57,7)
+       Max VN number :  0.15E+00 at (54,57,6)
+       Mesh    8
+       Max CFL number:  0.45E+00 at (65,59,3)
+       Max divergence:  0.10E+01 at (51,67,5)
+       Min divergence: -0.14E+01 at (53,70,5)
+       Max VN number :  0.95E-01 at (52,70,2)
+ 
+       Time Step    10948   December  9, 2026  18:56:05
+       Step Size:  0.903E-03 s, Total Time:   30.00000 s
+       Pressure Iterations: 4
+       Maximum Velocity Error:  0.12E-01 on Mesh 3 at (56,58,15)
+       Maximum Pressure Error:  0.14E+05 on Mesh 1 at (56,52,12)
+       Maximum CFL Number    :  0.30E+00 on Mesh 4 at (55,59,8)
+       Maximum VN Number     :  0.10E+00 on Mesh 3 at (53,54,11)
+       ---------------------------------------------------------------
+       Mesh    1
+       Max CFL number:  0.86E-01 at (52,59,15)
+       Max divergence:  0.21E+02 at (51,60,12)
+       Min divergence: -0.40E+01 at (52,52,15)
+       Max VN number :  0.23E-01 at (53,57,15)
+       Mesh    2
+       Max CFL number:  0.23E+00 at (56,58,10)
+       Max divergence:  0.26E+02 at (58,56,5)
+       Min divergence: -0.67E+01 at (54,54,4)
+       Max VN number :  0.54E-01 at (56,58,11)
+       Mesh    3
+       Max CFL number:  0.27E+00 at (56,57,14)
+       Max divergence:  0.38E+02 at (57,57,2)
+       Min divergence: -0.92E+01 at (56,53,12)
+       Max VN number :  0.10E+00 at (53,54,11)
+       Mesh    4
+       Max CFL number:  0.30E+00 at (55,59,8)
+       Max divergence:  0.13E+02 at (54,58,8)
+       Min divergence: -0.11E+02 at (53,57,1)
+       Max VN number :  0.89E-01 at (55,59,7)
+       Mesh    5
+       Max CFL number:  0.20E+00 at (58,57,4)
+       Max divergence:  0.24E+01 at (57,60,8)
+       Min divergence: -0.33E+01 at (61,56,3)
+       Max VN number :  0.52E-01 at (52,57,8)
+       Mesh    6
+       Max CFL number:  0.20E+00 at (52,57,14)
+       Max divergence:  0.31E+01 at (52,61,9)
+       Min divergence: -0.32E+01 at (47,58,14)
+       Max VN number :  0.60E-01 at (58,57,15)
+       Mesh    7
+       Max CFL number:  0.24E+00 at (55,57,12)
+       Max divergence:  0.30E+01 at (53,55,14)
+       Min divergence: -0.48E+01 at (51,58,14)
+       Max VN number :  0.61E-01 at (51,58,13)
+       Mesh    8
+       Max CFL number:  0.27E+00 at (58,58,4)
+       Max divergence:  0.23E+01 at (59,62,1)
+       Min divergence: -0.30E+01 at (53,53,1)
+       Max VN number :  0.54E-01 at (58,58,4)
+ 
+
+
+ Time Stepping Wall Clock Time (s):     4906.658
+ Total Elapsed Wall Clock Time (s):     4911.622
+
+STOP: FDS completed successfully (CHID: McCaffrey_57_kW_11)

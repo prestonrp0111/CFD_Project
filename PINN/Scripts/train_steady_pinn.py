@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 # ---------------------------------------------------------------------------
 DATA_PATH = Path("/mnt/d/Program Files/CFD_Project_V2/CFD_Project/CERTEC_04_D3/steady_plume_3d.npz")
 
-SCENARIO = "single_sweep"  # options: "baseline", "noisy", "sparse_2alt", single_sweep"
+SCENARIO = "single_sweep"  # options: baseline, noisy, sparse_2alt, single_sweep, single_sweep_noisy
 
 SCENARIOS = {
     "baseline": {
@@ -55,14 +55,23 @@ SCENARIOS = {
         "steps": 8000,
     },
     "single_sweep": {
-    "z_levels": [10.0],
-    "pts_per_loop": 92,
-    "pts_climb": 0,
-    "noise_u": 0.0,
-    "noise_T": 0.0,
-    "w_data": 10.0,
-    "steps": 8000,
-},
+        "z_levels": [10.0],
+        "pts_per_loop": 92,
+        "pts_climb": 0,
+        "noise_u": 0.0,
+        "noise_T": 0.0,
+        "w_data": 10.0,
+        "steps": 8000,
+    },
+    "single_sweep_noisy": {
+        "z_levels": [10.0],
+        "pts_per_loop": 92,
+        "pts_climb": 0,
+        "noise_u": 0.20,
+        "noise_T": 3.0,
+        "w_data": 10.0,
+        "steps": 8000,
+    },
 }
 
 CFG = SCENARIOS[SCENARIO]
@@ -150,27 +159,34 @@ def sample_drone_trajectory(x, y, z, fields, seed=SEED):
     x_lo, x_hi = float(x[0]) + 0.05, float(x[-1]) - 0.05
     y_lo, y_hi = float(y[0]) + 0.05, float(y[-1]) - 0.05
 
-    z_levels = CFG["z_levels"]
-    pts_list = []
+    if SCENARIO in ("single_sweep", "single_sweep_noisy"):
+        # One straight horizontal sampling line through the CFD volume.
+        xs = np.linspace(x_lo, x_hi, CFG["pts_per_loop"])
+        ys = np.zeros_like(xs)
+        zs = np.full_like(xs, CFG["z_levels"][0])
+        pts = np.stack([xs, ys, zs], axis=-1).astype(np.float32)
+    else:
+        z_levels = CFG["z_levels"]
+        pts_list = []
 
-    for idx, zl in enumerate(z_levels):
-        s = np.linspace(0.0, 2.0 * np.pi, CFG["pts_per_loop"], endpoint=False) + idx * (np.pi / 8.0)
-        r = 0.25 + 3.25 * np.abs(np.sin(2.0 * s))
-        xs = np.clip(0.30 + r * np.cos(s), x_lo, x_hi)
-        ys = np.clip(r * np.sin(s), y_lo, y_hi)
-        zs = np.full_like(xs, zl)
-        pts_list.append(np.stack([xs, ys, zs], axis=-1))
+        for idx, zl in enumerate(z_levels):
+            s = np.linspace(0.0, 2.0 * np.pi, CFG["pts_per_loop"], endpoint=False) + idx * (np.pi / 8.0)
+            r = 0.25 + 3.25 * np.abs(np.sin(2.0 * s))
+            xs = np.clip(0.30 + r * np.cos(s), x_lo, x_hi)
+            ys = np.clip(r * np.sin(s), y_lo, y_hi)
+            zs = np.full_like(xs, zl)
+            pts_list.append(np.stack([xs, ys, zs], axis=-1))
 
-        if idx < len(z_levels) - 1:
-            sc = np.linspace(0.0, 1.0, CFG["pts_climb"], endpoint=False)
-            ang = 2.0 * np.pi * sc
-            rc = 1.5
-            xc = np.clip(0.30 + rc * np.cos(ang), x_lo, x_hi)
-            yc = np.clip(rc * np.sin(ang), y_lo, y_hi)
-            zc = zl + (z_levels[idx + 1] - zl) * sc
-            pts_list.append(np.stack([xc, yc, zc], axis=-1))
+            if idx < len(z_levels) - 1:
+                sc = np.linspace(0.0, 1.0, CFG["pts_climb"], endpoint=False)
+                ang = 2.0 * np.pi * sc
+                rc = 1.5
+                xc = np.clip(0.30 + rc * np.cos(ang), x_lo, x_hi)
+                yc = np.clip(rc * np.sin(ang), y_lo, y_hi)
+                zc = zl + (z_levels[idx + 1] - zl) * sc
+                pts_list.append(np.stack([xc, yc, zc], axis=-1))
 
-    pts = np.concatenate(pts_list, axis=0).astype(np.float32)
+        pts = np.concatenate(pts_list, axis=0).astype(np.float32)
 
     interp_u = RegularGridInterpolator((x, y, z), fields["u"], bounds_error=True)
     interp_v = RegularGridInterpolator((x, y, z), fields["v"], bounds_error=True)
