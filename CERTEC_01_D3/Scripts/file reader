@@ -1,7 +1,0 @@
-import fdsreader
-
-sim = fdsreader.Simulation("./CERTEC_01_D3")
-for i, slc in enumerate(sim.slices):
-    # 3D slices have extent > 0 along all three axes (x, y, z)
-    print(f"[{i:02d}] {slc.quantity.name:20s} | cell_centered={slc.cell_centered} "
-          f"| extent={slc.extent} | n_times={len(slc.times)}")
