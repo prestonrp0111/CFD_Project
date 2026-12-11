@@ -1,7 +1,7 @@
 
  Fire Dynamics Simulator
 
- Current Date     : December  8, 2026  01:52:52
+ Current Date     : December 10, 2026  14:59:44
  Revision         : FDS-6.11.1-0-gff928db-release
  Revision Date    : Thu Jul 9 17:24:07 2026 -0400
  Compiler         : Intel(R) Fortran Compiler for applications running on Intel(R) 64, Version 2025.2.0 Build 20250605
@@ -1114,3 +1114,25 @@
    Mean beam length  1.000E+01 m
  
  
+
+ Run Time Diagnostics
+
+ Time Step:       1, Simulation Time:   0.02959 s, Step Size: 0.296E-01 s, Pressure Iterations: 10
+ Time Step:       2, Simulation Time:   0.05917 s, Step Size: 0.296E-01 s, Pressure Iterations: 10
+ Time Step:       3, Simulation Time:   0.08449 s, Step Size: 0.253E-01 s, Pressure Iterations: 10
+ Time Step:       4, Simulation Time:   0.10587 s, Step Size: 0.214E-01 s, Pressure Iterations: 10
+ Time Step:       5, Simulation Time:   0.12483 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:       6, Simulation Time:   0.14380 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:       7, Simulation Time:   0.16277 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:       8, Simulation Time:   0.18174 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:       9, Simulation Time:   0.20070 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:      10, Simulation Time:   0.21967 s, Step Size: 0.190E-01 s, Pressure Iterations: 10
+ Time Step:      20, Simulation Time:   0.39403 s, Step Size: 0.178E-01 s, Pressure Iterations: 10
+ Time Step:      30, Simulation Time:   0.62132 s, Step Size: 0.260E-01 s, Pressure Iterations: 6
+ Time Step:      40, Simulation Time:   0.83029 s, Step Size: 0.152E-01 s, Pressure Iterations: 6
+ Time Step:      50, Simulation Time:   0.98457 s, Step Size: 0.146E-01 s, Pressure Iterations: 6
+ Time Step:      60, Simulation Time:   1.12217 s, Step Size: 0.141E-01 s, Pressure Iterations: 10
+ Time Step:      70, Simulation Time:   1.24843 s, Step Size: 0.105E-01 s, Pressure Iterations: 6
+ Time Step:      80, Simulation Time:   1.34787 s, Step Size: 0.910E-02 s, Pressure Iterations: 5
+ Time Step:      90, Simulation Time:   1.43134 s, Step Size: 0.784E-02 s, Pressure Iterations: 5
+ Time Step:     100, Simulation Time:   1.50589 s, Step Size: 0.687E-02 s, Pressure Iterations: 5
